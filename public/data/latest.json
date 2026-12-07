@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-06T21:41:37+00:00",
+  "scraped_at": "2026-12-07T03:10:18+00:00",
   "source": "https://www.norcalyouthhockey.org/load-tts-schedule.php",
   "divisions": [
     {
@@ -11,7 +11,7 @@
           "teams": [
             {
               "name": "San Jose Jr. Sharks 10A-1",
-              "rating": 28.315,
+              "rating": 28.17,
               "rank": 1,
               "tier": "top",
               "gamesPlayed": 12,
@@ -22,35 +22,16 @@
               "goalsFor": 132,
               "goalsAgainst": 11,
               "goalDiff": 121,
-              "offense": 2.931,
-              "defense": 1.795,
-              "experimentalRating": 27.087,
+              "offense": 2.89,
+              "defense": 1.737,
+              "experimentalRating": 26.883,
               "experimentalRank": 1,
               "experimentalTier": "top"
             },
             {
-              "name": "San Jose Jr. Sharks 10A-2",
-              "rating": 22.866,
-              "rank": 2,
-              "tier": "mid",
-              "gamesPlayed": 12,
-              "wins": 9,
-              "losses": 3,
-              "ties": 0,
-              "points": 18,
-              "goalsFor": 39,
-              "goalsAgainst": 39,
-              "goalDiff": 0,
-              "offense": -0.55,
-              "defense": 0.441,
-              "experimentalRating": 22.252,
-              "experimentalRank": 3,
-              "experimentalTier": "mid"
-            },
-            {
               "name": "Cupertino Cougars 10A",
-              "rating": 22.848,
-              "rank": 3,
+              "rating": 22.816,
+              "rank": 2,
               "tier": "mid",
               "gamesPlayed": 7,
               "wins": 4,
@@ -60,34 +41,53 @@
               "goalsFor": 28,
               "goalsAgainst": 34,
               "goalDiff": -6,
-              "offense": 0.205,
-              "defense": 0.334,
-              "experimentalRating": 22.9,
+              "offense": 0.234,
+              "defense": 0.322,
+              "experimentalRating": 22.812,
               "experimentalRank": 2,
               "experimentalTier": "mid"
             },
             {
-              "name": "Tri-Valley Blue Devils 10A-2",
-              "rating": 22.07,
-              "rank": 4,
+              "name": "San Jose Jr. Sharks 10A-2",
+              "rating": 22.725,
+              "rank": 3,
               "tier": "mid",
-              "gamesPlayed": 8,
-              "wins": 4,
-              "losses": 4,
+              "gamesPlayed": 12,
+              "wins": 9,
+              "losses": 3,
               "ties": 0,
-              "points": 8,
-              "goalsFor": 35,
-              "goalsAgainst": 38,
-              "goalDiff": -3,
-              "offense": 0.45,
-              "defense": -1.131,
-              "experimentalRating": 21.68,
+              "points": 18,
+              "goalsFor": 39,
+              "goalsAgainst": 39,
+              "goalDiff": 0,
+              "offense": -0.576,
+              "defense": 0.375,
+              "experimentalRating": 22.055,
               "experimentalRank": 4,
               "experimentalTier": "mid"
             },
             {
+              "name": "Tri-Valley Blue Devils 10A-2",
+              "rating": 22.512,
+              "rank": 4,
+              "tier": "mid",
+              "gamesPlayed": 9,
+              "wins": 5,
+              "losses": 4,
+              "ties": 0,
+              "points": 10,
+              "goalsFor": 42,
+              "goalsAgainst": 38,
+              "goalDiff": 4,
+              "offense": 0.682,
+              "defense": -0.829,
+              "experimentalRating": 22.109,
+              "experimentalRank": 3,
+              "experimentalTier": "mid"
+            },
+            {
               "name": "Tri-Valley Blue Devils 10A-1",
-              "rating": 21.039,
+              "rating": 20.999,
               "rank": 5,
               "tier": "low",
               "gamesPlayed": 8,
@@ -98,28 +98,28 @@
               "goalsFor": 19,
               "goalsAgainst": 54,
               "goalDiff": -35,
-              "offense": -1.034,
-              "defense": -0.712,
-              "experimentalRating": 20.615,
+              "offense": -1.006,
+              "defense": -0.703,
+              "experimentalRating": 20.547,
               "experimentalRank": 5,
               "experimentalTier": "low"
             },
             {
               "name": "San Mateo Black Stars 10A",
-              "rating": 20.269,
+              "rating": 19.854,
               "rank": 6,
               "tier": "low",
-              "gamesPlayed": 12,
+              "gamesPlayed": 13,
               "wins": 0,
-              "losses": 12,
+              "losses": 13,
               "ties": 0,
               "points": 0,
               "goalsFor": 10,
-              "goalsAgainst": 81,
-              "goalDiff": -71,
-              "offense": -2.002,
-              "defense": -0.728,
-              "experimentalRating": 19.631,
+              "goalsAgainst": 88,
+              "goalDiff": -78,
+              "offense": -2.223,
+              "defense": -0.901,
+              "experimentalRating": 19.132,
               "experimentalRank": 6,
               "experimentalTier": "low"
             }
@@ -292,7 +292,7 @@
           "teams": [
             {
               "name": "San Jose Jr. Sharks 10A-1",
-              "rating": 4.671,
+              "rating": 4.611,
               "rank": 1,
               "tier": "top",
               "gamesPlayed": 5,
@@ -303,15 +303,15 @@
               "goalsFor": 68,
               "goalsAgainst": 5,
               "goalDiff": 63,
-              "offense": 1.95,
-              "defense": 1.936,
-              "experimentalRating": 3.886,
+              "offense": 2.121,
+              "defense": 1.695,
+              "experimentalRating": 3.816,
               "experimentalRank": 1,
               "experimentalTier": "top"
             },
             {
               "name": "Cupertino Cougars 10A",
-              "rating": 0.559,
+              "rating": 0.578,
               "rank": 2,
               "tier": "mid",
               "gamesPlayed": 5,
@@ -322,15 +322,15 @@
               "goalsFor": 24,
               "goalsAgainst": 12,
               "goalDiff": 12,
-              "offense": -0.219,
-              "defense": 1.18,
-              "experimentalRating": 0.961,
+              "offense": 0.029,
+              "defense": 0.953,
+              "experimentalRating": 0.982,
               "experimentalRank": 2,
               "experimentalTier": "mid"
             },
             {
               "name": "San Jose Jr. Sharks 10A-2",
-              "rating": 0.135,
+              "rating": 0.071,
               "rank": 3,
               "tier": "mid",
               "gamesPlayed": 5,
@@ -341,34 +341,34 @@
               "goalsFor": 23,
               "goalsAgainst": 12,
               "goalDiff": 11,
-              "offense": -0.358,
-              "defense": 0.59,
-              "experimentalRating": 0.232,
-              "experimentalRank": 3,
-              "experimentalTier": "mid"
-            },
-            {
-              "name": "Tri-Valley Blue Devils 10A-2",
-              "rating": -0.483,
-              "rank": 4,
-              "tier": "mid",
-              "gamesPlayed": 6,
-              "wins": 3,
-              "losses": 3,
-              "ties": 0,
-              "points": 6,
-              "goalsFor": 27,
-              "goalsAgainst": 33,
-              "goalDiff": -6,
-              "offense": 1.001,
-              "defense": -1.368,
-              "experimentalRating": -0.367,
+              "offense": -0.186,
+              "defense": 0.348,
+              "experimentalRating": 0.162,
               "experimentalRank": 4,
               "experimentalTier": "mid"
             },
             {
+              "name": "Tri-Valley Blue Devils 10A-2",
+              "rating": 0.031,
+              "rank": 4,
+              "tier": "mid",
+              "gamesPlayed": 7,
+              "wins": 4,
+              "losses": 3,
+              "ties": 0,
+              "points": 8,
+              "goalsFor": 34,
+              "goalsAgainst": 33,
+              "goalDiff": 1,
+              "offense": 1.064,
+              "defense": -0.825,
+              "experimentalRating": 0.239,
+              "experimentalRank": 3,
+              "experimentalTier": "mid"
+            },
+            {
               "name": "Tri-Valley Blue Devils 10A-1",
-              "rating": -2.3,
+              "rating": -2.193,
               "rank": 5,
               "tier": "low",
               "gamesPlayed": 7,
@@ -379,28 +379,28 @@
               "goalsFor": 15,
               "goalsAgainst": 54,
               "goalDiff": -39,
-              "offense": -1.069,
-              "defense": -1.089,
-              "experimentalRating": -2.158,
+              "offense": -1.081,
+              "defense": -0.944,
+              "experimentalRating": -2.025,
               "experimentalRank": 5,
               "experimentalTier": "low"
             },
             {
               "name": "San Mateo Black Stars 10A",
-              "rating": -2.582,
+              "rating": -3.097,
               "rank": 6,
               "tier": "low",
-              "gamesPlayed": 6,
+              "gamesPlayed": 7,
               "wins": 0,
-              "losses": 6,
+              "losses": 7,
               "ties": 0,
               "points": 0,
               "goalsFor": 7,
-              "goalsAgainst": 48,
-              "goalDiff": -41,
-              "offense": -1.305,
-              "defense": -1.25,
-              "experimentalRating": -2.555,
+              "goalsAgainst": 55,
+              "goalDiff": -48,
+              "offense": -1.946,
+              "defense": -1.227,
+              "experimentalRating": -3.173,
               "experimentalRank": 6,
               "experimentalTier": "low"
             }
@@ -514,21 +514,6 @@
         }
       },
       "games": [
-        {
-          "gameId": "57456",
-          "date": "12/06/26",
-          "day": "Sun",
-          "time": "1:30PM",
-          "rink": "Dublin",
-          "type": "Regular",
-          "away": "San Mateo Black Stars 10A",
-          "home": "Tri-Valley Blue Devils 10A-2",
-          "awayGoals": null,
-          "homeGoals": null,
-          "played": false,
-          "ageLabel": "10U",
-          "levelLabel": "A"
-        },
         {
           "gameId": "56660",
           "date": "12/12/26",
@@ -931,6 +916,21 @@
           "awayGoals": null,
           "homeGoals": null,
           "played": false,
+          "ageLabel": "10U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "57456",
+          "date": "12/06/26",
+          "day": "Sun",
+          "time": "1:30PM",
+          "rink": "Dublin",
+          "type": "Regular",
+          "away": "San Mateo Black Stars 10A",
+          "home": "Tri-Valley Blue Devils 10A-2",
+          "awayGoals": 0,
+          "homeGoals": 7,
+          "played": true,
           "ageLabel": "10U",
           "levelLabel": "A"
         },
@@ -1371,8 +1371,8 @@
         }
       ],
       "teamLinks": {
-        "San Mateo Black Stars 10A": "https://stats.caha.timetoscore.com/display-schedule?team=373&season=33&league=3&stat_class=1",
-        "Cupertino Cougars 10A": "https://stats.caha.timetoscore.com/display-schedule?team=129&season=33&league=3&stat_class=1"
+        "Cupertino Cougars 10A": "https://stats.caha.timetoscore.com/display-schedule?team=129&season=33&league=3&stat_class=1",
+        "San Mateo Black Stars 10A": "https://stats.caha.timetoscore.com/display-schedule?team=373&season=33&league=3&stat_class=1"
       }
     },
     {
@@ -1747,26 +1747,26 @@
           "teams": [
             {
               "name": "Santa Clara Blackhawks 12A",
-              "rating": 14.291,
+              "rating": 14.358,
               "rank": 1,
               "tier": "top",
-              "gamesPlayed": 9,
-              "wins": 5,
+              "gamesPlayed": 10,
+              "wins": 6,
               "losses": 3,
               "ties": 1,
-              "points": 11,
-              "goalsFor": 54,
-              "goalsAgainst": 30,
-              "goalDiff": 24,
-              "offense": 1.848,
-              "defense": 0.598,
-              "experimentalRating": 13.274,
+              "points": 13,
+              "goalsFor": 67,
+              "goalsAgainst": 31,
+              "goalDiff": 36,
+              "offense": 1.787,
+              "defense": 0.662,
+              "experimentalRating": 13.277,
               "experimentalRank": 1,
               "experimentalTier": "top"
             },
             {
               "name": "Vacaville Jets 12A",
-              "rating": 12.743,
+              "rating": 12.746,
               "rank": 2,
               "tier": "mid",
               "gamesPlayed": 7,
@@ -1777,15 +1777,15 @@
               "goalsFor": 34,
               "goalsAgainst": 17,
               "goalDiff": 17,
-              "offense": 0.478,
-              "defense": 0.974,
-              "experimentalRating": 12.28,
+              "offense": 0.519,
+              "defense": 0.932,
+              "experimentalRating": 12.279,
               "experimentalRank": 3,
               "experimentalTier": "top"
             },
             {
               "name": "San Jose Jr. Sharks 12A",
-              "rating": 12.421,
+              "rating": 12.408,
               "rank": 3,
               "tier": "mid",
               "gamesPlayed": 11,
@@ -1796,15 +1796,15 @@
               "goalsFor": 56,
               "goalsAgainst": 27,
               "goalDiff": 29,
-              "offense": 1.157,
-              "defense": 0.362,
+              "offense": 1.169,
+              "defense": 0.35,
               "experimentalRating": 12.347,
               "experimentalRank": 2,
               "experimentalTier": "top"
             },
             {
               "name": "Oakland Bears",
-              "rating": 11.854,
+              "rating": 11.845,
               "rank": 4,
               "tier": "mid",
               "gamesPlayed": 6,
@@ -1815,15 +1815,15 @@
               "goalsFor": 14,
               "goalsAgainst": 12,
               "goalDiff": 2,
-              "offense": -0.926,
-              "defense": 1.911,
-              "experimentalRating": 11.813,
+              "offense": -0.923,
+              "defense": 1.907,
+              "experimentalRating": 11.812,
               "experimentalRank": 4,
               "experimentalTier": "top"
             },
             {
               "name": "Tri-Valley Lady Blue Devils 12AAA",
-              "rating": 11.384,
+              "rating": 11.375,
               "rank": 5,
               "tier": "mid",
               "gamesPlayed": 5,
@@ -1834,15 +1834,15 @@
               "goalsFor": 15,
               "goalsAgainst": 13,
               "goalDiff": 2,
-              "offense": 0.252,
-              "defense": 0.245,
+              "offense": 0.257,
+              "defense": 0.24,
               "experimentalRating": 11.325,
               "experimentalRank": 5,
               "experimentalTier": "top"
             },
             {
               "name": "Tri-Valley Blue Devils 12A",
-              "rating": 10.886,
+              "rating": 10.892,
               "rank": 6,
               "tier": "mid",
               "gamesPlayed": 7,
@@ -1853,15 +1853,15 @@
               "goalsFor": 34,
               "goalsAgainst": 33,
               "goalDiff": 1,
-              "offense": -0.058,
-              "defense": -0.223,
+              "offense": -0.031,
+              "defense": -0.25,
               "experimentalRating": 10.547,
               "experimentalRank": 6,
               "experimentalTier": "mid"
             },
             {
               "name": "Cupertino Cougars 12A",
-              "rating": 9.452,
+              "rating": 9.448,
               "rank": 7,
               "tier": "low",
               "gamesPlayed": 10,
@@ -1872,15 +1872,15 @@
               "goalsFor": 19,
               "goalsAgainst": 41,
               "goalDiff": -22,
-              "offense": -1.411,
-              "defense": -0.04,
+              "offense": -1.4,
+              "defense": -0.051,
               "experimentalRating": 9.377,
               "experimentalRank": 7,
               "experimentalTier": "mid"
             },
             {
               "name": "Fresno Jr. Monsters 12A",
-              "rating": 8.811,
+              "rating": 8.814,
               "rank": 8,
               "tier": "low",
               "gamesPlayed": 9,
@@ -1891,28 +1891,28 @@
               "goalsFor": 34,
               "goalsAgainst": 63,
               "goalDiff": -29,
-              "offense": 0.056,
-              "defense": -1.691,
-              "experimentalRating": 9.193,
+              "offense": 0.078,
+              "defense": -1.714,
+              "experimentalRating": 9.192,
               "experimentalRank": 8,
               "experimentalTier": "mid"
             },
             {
               "name": "Santa Rosa Flyers 12A",
-              "rating": 7.517,
+              "rating": 7.465,
               "rank": 9,
               "tier": "low",
-              "gamesPlayed": 7,
+              "gamesPlayed": 8,
               "wins": 0,
-              "losses": 7,
+              "losses": 8,
               "ties": 0,
               "points": 0,
-              "goalsFor": 14,
-              "goalsAgainst": 49,
-              "goalDiff": -35,
-              "offense": -1.396,
-              "defense": -2.135,
-              "experimentalRating": 7.297,
+              "goalsFor": 15,
+              "goalsAgainst": 62,
+              "goalDiff": -47,
+              "offense": -1.456,
+              "defense": -2.077,
+              "experimentalRating": 7.295,
               "experimentalRank": 9,
               "experimentalTier": "low"
             }
@@ -2104,20 +2104,20 @@
           "teams": [
             {
               "name": "Santa Clara Blackhawks 12A",
-              "rating": 3.539,
+              "rating": 3.4,
               "rank": 1,
               "tier": "top",
-              "gamesPlayed": 5,
-              "wins": 4,
+              "gamesPlayed": 6,
+              "wins": 5,
               "losses": 1,
               "ties": 0,
-              "points": 8,
-              "goalsFor": 37,
-              "goalsAgainst": 13,
-              "goalDiff": 24,
-              "offense": 1.156,
-              "defense": 1.678,
-              "experimentalRating": 2.834,
+              "points": 10,
+              "goalsFor": 50,
+              "goalsAgainst": 14,
+              "goalDiff": 36,
+              "offense": 1.11,
+              "defense": 1.511,
+              "experimentalRating": 2.621,
               "experimentalRank": 1,
               "experimentalTier": "top"
             },
@@ -2134,15 +2134,15 @@
               "goalsFor": 21,
               "goalsAgainst": 6,
               "goalDiff": 15,
-              "offense": 0.929,
-              "defense": 1.533,
-              "experimentalRating": 2.462,
+              "offense": 0.93,
+              "defense": 1.579,
+              "experimentalRating": 2.509,
               "experimentalRank": 2,
               "experimentalTier": "top"
             },
             {
               "name": "Vacaville Jets 12A",
-              "rating": 1.74,
+              "rating": 1.75,
               "rank": 3,
               "tier": "top",
               "gamesPlayed": 5,
@@ -2153,17 +2153,17 @@
               "goalsFor": 23,
               "goalsAgainst": 11,
               "goalDiff": 12,
-              "offense": 0.389,
-              "defense": 0.957,
-              "experimentalRating": 1.346,
+              "offense": 0.383,
+              "defense": 1.007,
+              "experimentalRating": 1.39,
               "experimentalRank": 3,
               "experimentalTier": "top"
             },
             {
               "name": "Tri-Valley Blue Devils 12A",
-              "rating": 0.945,
+              "rating": 0.869,
               "rank": 4,
-              "tier": "top",
+              "tier": "mid",
               "gamesPlayed": 5,
               "wins": 3,
               "losses": 2,
@@ -2172,15 +2172,15 @@
               "goalsFor": 27,
               "goalsAgainst": 26,
               "goalDiff": 1,
-              "offense": 0.979,
-              "defense": -0.073,
-              "experimentalRating": 0.906,
+              "offense": 0.91,
+              "defense": -0.109,
+              "experimentalRating": 0.801,
               "experimentalRank": 4,
               "experimentalTier": "top"
             },
             {
               "name": "Cupertino Cougars 12A",
-              "rating": -1.139,
+              "rating": -1.09,
               "rank": 5,
               "tier": "mid",
               "gamesPlayed": 3,
@@ -2191,15 +2191,15 @@
               "goalsFor": 7,
               "goalsAgainst": 10,
               "goalDiff": -3,
-              "offense": -1.562,
-              "defense": 0.099,
-              "experimentalRating": -1.463,
+              "offense": -1.533,
+              "defense": 0.164,
+              "experimentalRating": -1.369,
               "experimentalRank": 5,
               "experimentalTier": "mid"
             },
             {
               "name": "Fresno Jr. Monsters 12A",
-              "rating": -2.877,
+              "rating": -2.897,
               "rank": 6,
               "tier": "low",
               "gamesPlayed": 5,
@@ -2210,28 +2210,28 @@
               "goalsFor": 19,
               "goalsAgainst": 42,
               "goalDiff": -23,
-              "offense": 0.158,
-              "defense": -1.869,
-              "experimentalRating": -1.711,
+              "offense": 0.073,
+              "defense": -1.864,
+              "experimentalRating": -1.791,
               "experimentalRank": 6,
               "experimentalTier": "mid"
             },
             {
               "name": "Santa Rosa Flyers 12A",
-              "rating": -4.534,
+              "rating": -4.359,
               "rank": 7,
               "tier": "low",
-              "gamesPlayed": 4,
+              "gamesPlayed": 5,
               "wins": 0,
-              "losses": 4,
+              "losses": 5,
               "ties": 0,
               "points": 0,
-              "goalsFor": 6,
-              "goalsAgainst": 32,
-              "goalDiff": -26,
-              "offense": -2.049,
-              "defense": -2.324,
-              "experimentalRating": -4.373,
+              "goalsFor": 7,
+              "goalsAgainst": 45,
+              "goalDiff": -38,
+              "offense": -1.873,
+              "defense": -2.288,
+              "experimentalRating": -4.161,
               "experimentalRank": 7,
               "experimentalTier": "low"
             }
@@ -2364,21 +2364,6 @@
         }
       },
       "games": [
-        {
-          "gameId": "56389",
-          "date": "12/06/26",
-          "day": "Sun",
-          "time": "3:45PM",
-          "rink": "Santa Rosa",
-          "type": "Regular",
-          "away": "Santa Clara Blackhawks 12A",
-          "home": "Santa Rosa Flyers 12A",
-          "awayGoals": null,
-          "homeGoals": null,
-          "played": false,
-          "ageLabel": "12U",
-          "levelLabel": "A"
-        },
         {
           "gameId": "60926",
           "date": "12/13/26",
@@ -2841,6 +2826,21 @@
           "awayGoals": null,
           "homeGoals": null,
           "played": false,
+          "ageLabel": "12U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "56389",
+          "date": "12/06/26",
+          "day": "Sun",
+          "time": "3:45PM",
+          "rink": "Santa Rosa",
+          "type": "Regular",
+          "away": "Santa Clara Blackhawks 12A",
+          "home": "Santa Rosa Flyers 12A",
+          "awayGoals": 13,
+          "homeGoals": 1,
+          "played": true,
           "ageLabel": "12U",
           "levelLabel": "A"
         },
@@ -3356,10 +3356,10 @@
         }
       ],
       "teamLinks": {
-        "Santa Rosa Flyers 12A": "https://stats.caha.timetoscore.com/display-schedule?team=38&season=33&league=3&stat_class=1",
-        "Vacaville Jets 12A": "https://stats.caha.timetoscore.com/display-schedule?team=27&season=33&league=3&stat_class=1",
         "Santa Clara Blackhawks 12A": "https://stats.caha.timetoscore.com/display-schedule?team=75&season=33&league=3&stat_class=1",
-        "Cupertino Cougars 12A": "https://stats.caha.timetoscore.com/display-schedule?team=125&season=33&league=3&stat_class=1"
+        "Cupertino Cougars 12A": "https://stats.caha.timetoscore.com/display-schedule?team=125&season=33&league=3&stat_class=1",
+        "Santa Rosa Flyers 12A": "https://stats.caha.timetoscore.com/display-schedule?team=38&season=33&league=3&stat_class=1",
+        "Vacaville Jets 12A": "https://stats.caha.timetoscore.com/display-schedule?team=27&season=33&league=3&stat_class=1"
       }
     },
     {
@@ -3371,7 +3371,7 @@
           "teams": [
             {
               "name": "Capital Thunder 12B",
-              "rating": 4.113,
+              "rating": 3.852,
               "rank": 1,
               "tier": "top",
               "gamesPlayed": 7,
@@ -3382,15 +3382,15 @@
               "goalsFor": 68,
               "goalsAgainst": 19,
               "goalDiff": 49,
-              "offense": 2.236,
-              "defense": 1.577,
-              "experimentalRating": 3.813,
+              "offense": 2.188,
+              "defense": 1.575,
+              "experimentalRating": 3.763,
               "experimentalRank": 1,
               "experimentalTier": "top"
             },
             {
               "name": "San Jose Jr. Sharks 12B",
-              "rating": 2.796,
+              "rating": 2.694,
               "rank": 2,
               "tier": "top",
               "gamesPlayed": 11,
@@ -3401,15 +3401,15 @@
               "goalsFor": 58,
               "goalsAgainst": 23,
               "goalDiff": 35,
-              "offense": 0.528,
-              "defense": 2.17,
-              "experimentalRating": 2.698,
+              "offense": 0.468,
+              "defense": 2.221,
+              "experimentalRating": 2.689,
               "experimentalRank": 2,
               "experimentalTier": "top"
             },
             {
               "name": "Vacaville Jets 12B",
-              "rating": 1.094,
+              "rating": 1.091,
               "rank": 3,
               "tier": "mid",
               "gamesPlayed": 7,
@@ -3420,15 +3420,15 @@
               "goalsFor": 54,
               "goalsAgainst": 29,
               "goalDiff": 25,
-              "offense": 0.807,
-              "defense": 0.387,
-              "experimentalRating": 1.194,
+              "offense": 0.744,
+              "defense": 0.501,
+              "experimentalRating": 1.245,
               "experimentalRank": 3,
               "experimentalTier": "mid"
             },
             {
               "name": "Oakland Bears 12B",
-              "rating": 0.859,
+              "rating": 0.732,
               "rank": 4,
               "tier": "mid",
               "gamesPlayed": 14,
@@ -3439,15 +3439,15 @@
               "goalsFor": 69,
               "goalsAgainst": 64,
               "goalDiff": 5,
-              "offense": 0.854,
-              "defense": 0.112,
-              "experimentalRating": 0.966,
+              "offense": 0.817,
+              "defense": 0.146,
+              "experimentalRating": 0.963,
               "experimentalRank": 4,
               "experimentalTier": "mid"
             },
             {
               "name": "San Diego Saints 12B",
-              "rating": 0.575,
+              "rating": 0.328,
               "rank": 5,
               "tier": "mid",
               "gamesPlayed": 5,
@@ -3458,47 +3458,47 @@
               "goalsFor": 13,
               "goalsAgainst": 19,
               "goalDiff": -6,
-              "offense": -0.438,
-              "defense": 0.879,
-              "experimentalRating": 0.441,
+              "offense": -0.457,
+              "defense": 0.893,
+              "experimentalRating": 0.436,
               "experimentalRank": 5,
               "experimentalTier": "mid"
             },
             {
-              "name": "San Francisco Sabercats 12B",
-              "rating": -4.479,
+              "name": "Santa Rosa Flyers 12B",
+              "rating": -3.875,
               "rank": 6,
               "tier": "low",
-              "gamesPlayed": 5,
-              "wins": 0,
+              "gamesPlayed": 6,
+              "wins": 1,
               "losses": 4,
               "ties": 1,
-              "points": 1,
-              "goalsFor": 9,
-              "goalsAgainst": 70,
-              "goalDiff": -61,
-              "offense": -1.802,
-              "defense": -2.463,
-              "experimentalRating": -4.265,
+              "points": 3,
+              "goalsFor": 17,
+              "goalsAgainst": 59,
+              "goalDiff": -42,
+              "offense": -1.842,
+              "defense": -2.554,
+              "experimentalRating": -4.396,
               "experimentalRank": 6,
               "experimentalTier": "low"
             },
             {
-              "name": "Santa Rosa Flyers 12B",
-              "rating": -4.958,
+              "name": "San Francisco Sabercats 12B",
+              "rating": -4.822,
               "rank": 7,
               "tier": "low",
-              "gamesPlayed": 5,
+              "gamesPlayed": 6,
               "wins": 0,
-              "losses": 4,
+              "losses": 5,
               "ties": 1,
               "points": 1,
-              "goalsFor": 8,
-              "goalsAgainst": 55,
-              "goalDiff": -47,
-              "offense": -2.185,
-              "defense": -2.664,
-              "experimentalRating": -4.849,
+              "goalsFor": 13,
+              "goalsAgainst": 79,
+              "goalDiff": -66,
+              "offense": -1.918,
+              "defense": -2.781,
+              "experimentalRating": -4.699,
               "experimentalRank": 7,
               "experimentalTier": "low"
             }
@@ -3654,7 +3654,7 @@
           "teams": [
             {
               "name": "Capital Thunder 12B",
-              "rating": 3.601,
+              "rating": 3.246,
               "rank": 1,
               "tier": "top",
               "gamesPlayed": 6,
@@ -3665,15 +3665,15 @@
               "goalsFor": 57,
               "goalsAgainst": 17,
               "goalDiff": 40,
-              "offense": 1.722,
-              "defense": 1.719,
-              "experimentalRating": 3.441,
+              "offense": 1.658,
+              "defense": 1.69,
+              "experimentalRating": 3.348,
               "experimentalRank": 1,
               "experimentalTier": "top"
             },
             {
               "name": "San Jose Jr. Sharks 12B",
-              "rating": 3.089,
+              "rating": 3.023,
               "rank": 2,
               "tier": "top",
               "gamesPlayed": 5,
@@ -3684,15 +3684,15 @@
               "goalsFor": 36,
               "goalsAgainst": 11,
               "goalDiff": 25,
-              "offense": 0.722,
-              "defense": 2.161,
-              "experimentalRating": 2.883,
+              "offense": 0.634,
+              "defense": 2.236,
+              "experimentalRating": 2.87,
               "experimentalRank": 2,
               "experimentalTier": "top"
             },
             {
               "name": "Vacaville Jets 12B",
-              "rating": 1.477,
+              "rating": 1.265,
               "rank": 3,
               "tier": "mid",
               "gamesPlayed": 5,
@@ -3703,15 +3703,15 @@
               "goalsFor": 40,
               "goalsAgainst": 17,
               "goalDiff": 23,
-              "offense": 0.774,
-              "defense": 0.793,
-              "experimentalRating": 1.567,
+              "offense": 0.687,
+              "defense": 0.867,
+              "experimentalRating": 1.554,
               "experimentalRank": 3,
               "experimentalTier": "mid"
             },
             {
               "name": "Oakland Bears 12B",
-              "rating": 0.311,
+              "rating": -0.053,
               "rank": 4,
               "tier": "mid",
               "gamesPlayed": 6,
@@ -3722,48 +3722,48 @@
               "goalsFor": 31,
               "goalsAgainst": 37,
               "goalDiff": -6,
-              "offense": 0.607,
-              "defense": -0.009,
-              "experimentalRating": 0.598,
+              "offense": 0.543,
+              "defense": -0.038,
+              "experimentalRating": 0.505,
               "experimentalRank": 4,
               "experimentalTier": "mid"
             },
             {
               "name": "Santa Rosa Flyers 12B",
-              "rating": -4.087,
+              "rating": -2.792,
               "rank": 5,
               "tier": "low",
-              "gamesPlayed": 3,
-              "wins": 0,
+              "gamesPlayed": 4,
+              "wins": 1,
               "losses": 2,
               "ties": 1,
-              "points": 1,
-              "goalsFor": 7,
-              "goalsAgainst": 28,
-              "goalDiff": -21,
-              "offense": -1.725,
-              "defense": -2.57,
-              "experimentalRating": -4.295,
-              "experimentalRank": 6,
+              "points": 3,
+              "goalsFor": 16,
+              "goalsAgainst": 32,
+              "goalDiff": -16,
+              "offense": -1.302,
+              "defense": -2.429,
+              "experimentalRating": -3.731,
+              "experimentalRank": 5,
               "experimentalTier": "low"
             },
             {
               "name": "San Francisco Sabercats 12B",
-              "rating": -4.391,
+              "rating": -4.688,
               "rank": 6,
               "tier": "low",
-              "gamesPlayed": 5,
+              "gamesPlayed": 6,
               "wins": 0,
-              "losses": 4,
+              "losses": 5,
               "ties": 1,
               "points": 1,
-              "goalsFor": 9,
-              "goalsAgainst": 70,
-              "goalDiff": -61,
-              "offense": -2.1,
-              "defense": -2.094,
-              "experimentalRating": -4.194,
-              "experimentalRank": 5,
+              "goalsFor": 13,
+              "goalsAgainst": 79,
+              "goalDiff": -66,
+              "offense": -2.219,
+              "defense": -2.326,
+              "experimentalRating": -4.545,
+              "experimentalRank": 6,
               "experimentalTier": "low"
             }
           ],
@@ -3876,21 +3876,6 @@
         }
       },
       "games": [
-        {
-          "gameId": "56390",
-          "date": "12/06/26",
-          "day": "Sun",
-          "time": "5:30PM",
-          "rink": "Santa Rosa",
-          "type": "Regular",
-          "away": "San Francisco Sabercats 12B",
-          "home": "Santa Rosa Flyers 12B",
-          "awayGoals": null,
-          "homeGoals": null,
-          "played": false,
-          "ageLabel": "12U",
-          "levelLabel": "B"
-        },
         {
           "gameId": "57648",
           "date": "12/13/26",
@@ -4327,6 +4312,21 @@
           "levelLabel": "B"
         },
         {
+          "gameId": "56390",
+          "date": "12/06/26",
+          "day": "Sun",
+          "time": "5:30PM",
+          "rink": "Santa Rosa",
+          "type": "Regular",
+          "away": "San Francisco Sabercats 12B",
+          "home": "Santa Rosa Flyers 12B",
+          "awayGoals": 4,
+          "homeGoals": 9,
+          "played": true,
+          "ageLabel": "12U",
+          "levelLabel": "B"
+        },
+        {
           "gameId": "56530",
           "date": "12/06/26",
           "day": "Sun",
@@ -4757,28 +4757,9 @@
         "All": {
           "teams": [
             {
-              "name": "San Jose Jr. Sharks 12AA-1",
-              "rating": 21.242,
-              "rank": 1,
-              "tier": "top",
-              "gamesPlayed": 5,
-              "wins": 4,
-              "losses": 1,
-              "ties": 0,
-              "points": 8,
-              "goalsFor": 23,
-              "goalsAgainst": 8,
-              "goalDiff": 15,
-              "offense": 1.129,
-              "defense": 2.538,
-              "experimentalRating": 20.994,
-              "experimentalRank": 1,
-              "experimentalTier": "top"
-            },
-            {
               "name": "Tri-Valley Blue Devils 12AA-1",
-              "rating": 21.171,
-              "rank": 2,
+              "rating": 21.358,
+              "rank": 1,
               "tier": "top",
               "gamesPlayed": 6,
               "wins": 5,
@@ -4789,33 +4770,52 @@
               "goalsAgainst": 11,
               "goalDiff": 31,
               "offense": 1.542,
-              "defense": 1.746,
-              "experimentalRating": 20.653,
+              "defense": 1.89,
+              "experimentalRating": 20.799,
               "experimentalRank": 2,
               "experimentalTier": "top"
             },
             {
-              "name": "San Jose Jr. Sharks 12AA-3",
-              "rating": 21.023,
-              "rank": 3,
+              "name": "San Jose Jr. Sharks 12AA-1",
+              "rating": 21.326,
+              "rank": 2,
               "tier": "top",
-              "gamesPlayed": 7,
-              "wins": 6,
-              "losses": 0,
-              "ties": 1,
-              "points": 13,
-              "goalsFor": 52,
-              "goalsAgainst": 15,
-              "goalDiff": 37,
-              "offense": 1.825,
-              "defense": 0.873,
-              "experimentalRating": 20.116,
-              "experimentalRank": 3,
+              "gamesPlayed": 5,
+              "wins": 4,
+              "losses": 1,
+              "ties": 0,
+              "points": 8,
+              "goalsFor": 23,
+              "goalsAgainst": 8,
+              "goalDiff": 15,
+              "offense": 1.172,
+              "defense": 2.554,
+              "experimentalRating": 21.057,
+              "experimentalRank": 1,
               "experimentalTier": "top"
             },
             {
+              "name": "San Jose Jr. Sharks 12AA-3",
+              "rating": 20.366,
+              "rank": 3,
+              "tier": "top",
+              "gamesPlayed": 8,
+              "wins": 6,
+              "losses": 0,
+              "ties": 2,
+              "points": 14,
+              "goalsFor": 58,
+              "goalsAgainst": 21,
+              "goalDiff": 37,
+              "offense": 1.712,
+              "defense": 0.457,
+              "experimentalRating": 19.584,
+              "experimentalRank": 3,
+              "experimentalTier": "mid"
+            },
+            {
               "name": "Tri-Valley Blue Devils 12AA-2",
-              "rating": 17.031,
+              "rating": 16.989,
               "rank": 4,
               "tier": "mid",
               "gamesPlayed": 10,
@@ -4826,15 +4826,15 @@
               "goalsFor": 34,
               "goalsAgainst": 49,
               "goalDiff": -15,
-              "offense": -0.167,
-              "defense": -0.602,
-              "experimentalRating": 16.807,
+              "offense": -0.244,
+              "defense": -0.573,
+              "experimentalRating": 16.756,
               "experimentalRank": 4,
-              "experimentalTier": "mid"
+              "experimentalTier": "low"
             },
             {
               "name": "Cupertino Cougars 12AA",
-              "rating": 16.723,
+              "rating": 16.805,
               "rank": 5,
               "tier": "mid",
               "gamesPlayed": 10,
@@ -4845,15 +4845,15 @@
               "goalsFor": 36,
               "goalsAgainst": 46,
               "goalDiff": -10,
-              "offense": 0.172,
-              "defense": -1.043,
-              "experimentalRating": 16.236,
+              "offense": 0.127,
+              "defense": -0.962,
+              "experimentalRating": 16.278,
               "experimentalRank": 5,
-              "experimentalTier": "mid"
+              "experimentalTier": "low"
             },
             {
               "name": "Reno Ice 12AA",
-              "rating": 16.717,
+              "rating": 16.645,
               "rank": 6,
               "tier": "mid",
               "gamesPlayed": 7,
@@ -4864,28 +4864,28 @@
               "goalsFor": 23,
               "goalsAgainst": 31,
               "goalDiff": -8,
-              "offense": -0.817,
-              "defense": -0.616,
-              "experimentalRating": 15.985,
+              "offense": -0.941,
+              "defense": -0.539,
+              "experimentalRating": 15.939,
               "experimentalRank": 6,
-              "experimentalTier": "mid"
+              "experimentalTier": "low"
             },
             {
               "name": "San Jose Jr. Sharks 12AA-2",
-              "rating": 14.936,
+              "rating": 15.479,
               "rank": 7,
               "tier": "low",
-              "gamesPlayed": 9,
+              "gamesPlayed": 10,
               "wins": 0,
               "losses": 8,
-              "ties": 1,
-              "points": 1,
-              "goalsFor": 22,
-              "goalsAgainst": 65,
+              "ties": 2,
+              "points": 2,
+              "goalsFor": 28,
+              "goalsAgainst": 71,
               "goalDiff": -43,
-              "offense": -0.943,
-              "defense": -1.709,
-              "experimentalRating": 14.714,
+              "offense": -0.631,
+              "defense": -1.631,
+              "experimentalRating": 15.11,
               "experimentalRank": 7,
               "experimentalTier": "low"
             }
@@ -5095,28 +5095,9 @@
         "Regular": {
           "teams": [
             {
-              "name": "San Jose Jr. Sharks 12AA-1",
-              "rating": 2.481,
-              "rank": 1,
-              "tier": "top",
-              "gamesPlayed": 4,
-              "wins": 3,
-              "losses": 1,
-              "ties": 0,
-              "points": 6,
-              "goalsFor": 17,
-              "goalsAgainst": 8,
-              "goalDiff": 9,
-              "offense": 1.156,
-              "defense": 2.028,
-              "experimentalRating": 3.184,
-              "experimentalRank": 1,
-              "experimentalTier": "top"
-            },
-            {
               "name": "Tri-Valley Blue Devils 12AA-1",
-              "rating": 2.416,
-              "rank": 2,
+              "rating": 2.506,
+              "rank": 1,
               "tier": "top",
               "gamesPlayed": 4,
               "wins": 3,
@@ -5126,34 +5107,53 @@
               "goalsFor": 23,
               "goalsAgainst": 7,
               "goalDiff": 16,
-              "offense": 1.201,
-              "defense": 1.878,
-              "experimentalRating": 3.079,
+              "offense": 1.101,
+              "defense": 2.151,
+              "experimentalRating": 3.252,
+              "experimentalRank": 1,
+              "experimentalTier": "top"
+            },
+            {
+              "name": "San Jose Jr. Sharks 12AA-1",
+              "rating": 2.452,
+              "rank": 2,
+              "tier": "top",
+              "gamesPlayed": 4,
+              "wins": 3,
+              "losses": 1,
+              "ties": 0,
+              "points": 6,
+              "goalsFor": 17,
+              "goalsAgainst": 8,
+              "goalDiff": 9,
+              "offense": 1.232,
+              "defense": 2.015,
+              "experimentalRating": 3.247,
               "experimentalRank": 2,
               "experimentalTier": "top"
             },
             {
               "name": "San Jose Jr. Sharks 12AA-3",
-              "rating": 2.03,
+              "rating": 1.257,
               "rank": 3,
               "tier": "top",
-              "gamesPlayed": 4,
+              "gamesPlayed": 5,
               "wins": 3,
               "losses": 0,
-              "ties": 1,
-              "points": 7,
-              "goalsFor": 32,
-              "goalsAgainst": 12,
+              "ties": 2,
+              "points": 8,
+              "goalsFor": 38,
+              "goalsAgainst": 18,
               "goalDiff": 20,
-              "offense": 1.508,
-              "defense": -0.4,
-              "experimentalRating": 1.108,
+              "offense": 1.469,
+              "defense": -1.013,
+              "experimentalRating": 0.456,
               "experimentalRank": 3,
               "experimentalTier": "mid"
             },
             {
               "name": "Cupertino Cougars 12AA",
-              "rating": -0.45,
+              "rating": -0.526,
               "rank": 4,
               "tier": "mid",
               "gamesPlayed": 3,
@@ -5164,15 +5164,15 @@
               "goalsFor": 8,
               "goalsAgainst": 13,
               "goalDiff": -5,
-              "offense": -0.033,
-              "defense": -0.37,
-              "experimentalRating": -0.403,
+              "offense": -0.003,
+              "defense": -0.339,
+              "experimentalRating": -0.342,
               "experimentalRank": 4,
               "experimentalTier": "mid"
             },
             {
               "name": "Tri-Valley Blue Devils 12AA-2",
-              "rating": -1.282,
+              "rating": -1.37,
               "rank": 5,
               "tier": "mid",
               "gamesPlayed": 5,
@@ -5183,17 +5183,17 @@
               "goalsFor": 17,
               "goalsAgainst": 26,
               "goalDiff": -9,
-              "offense": -0.381,
-              "defense": -1.001,
-              "experimentalRating": -1.382,
+              "offense": -0.691,
+              "defense": -0.834,
+              "experimentalRating": -1.525,
               "experimentalRank": 5,
               "experimentalTier": "low"
             },
             {
               "name": "Reno Ice 12AA",
-              "rating": -1.808,
+              "rating": -1.963,
               "rank": 6,
-              "tier": "mid",
+              "tier": "low",
               "gamesPlayed": 4,
               "wins": 0,
               "losses": 2,
@@ -5202,29 +5202,29 @@
               "goalsFor": 11,
               "goalsAgainst": 18,
               "goalDiff": -7,
-              "offense": -1.527,
-              "defense": -1.023,
-              "experimentalRating": -2.55,
-              "experimentalRank": 6,
+              "offense": -1.727,
+              "defense": -0.869,
+              "experimentalRating": -2.596,
+              "experimentalRank": 7,
               "experimentalTier": "low"
             },
             {
               "name": "San Jose Jr. Sharks 12AA-2",
-              "rating": -3.387,
+              "rating": -2.355,
               "rank": 7,
               "tier": "low",
-              "gamesPlayed": 4,
+              "gamesPlayed": 5,
               "wins": 0,
               "losses": 3,
-              "ties": 1,
-              "points": 1,
-              "goalsFor": 7,
-              "goalsAgainst": 31,
+              "ties": 2,
+              "points": 2,
+              "goalsFor": 13,
+              "goalsAgainst": 37,
               "goalDiff": -24,
-              "offense": -1.923,
-              "defense": -1.112,
-              "experimentalRating": -3.035,
-              "experimentalRank": 7,
+              "offense": -1.381,
+              "defense": -1.111,
+              "experimentalRating": -2.492,
+              "experimentalRank": 6,
               "experimentalTier": "low"
             }
           ],
@@ -5232,21 +5232,6 @@
         }
       },
       "games": [
-        {
-          "gameId": "60161",
-          "date": "12/06/26",
-          "day": "Sun",
-          "time": "4:00PM",
-          "rink": "San Jose Orange",
-          "type": "Regular",
-          "away": "San Jose Jr. Sharks 12AA-3",
-          "home": "San Jose Jr. Sharks 12AA-2",
-          "awayGoals": null,
-          "homeGoals": null,
-          "played": false,
-          "ageLabel": "12U",
-          "levelLabel": "AA"
-        },
         {
           "gameId": "61007",
           "date": "12/12/26",
@@ -5758,6 +5743,21 @@
           "levelLabel": "AA"
         },
         {
+          "gameId": "60161",
+          "date": "12/06/26",
+          "day": "Sun",
+          "time": "4:00PM",
+          "rink": "San Jose Orange",
+          "type": "Regular",
+          "away": "San Jose Jr. Sharks 12AA-3",
+          "home": "San Jose Jr. Sharks 12AA-2",
+          "awayGoals": 6,
+          "homeGoals": 6,
+          "played": true,
+          "ageLabel": "12U",
+          "levelLabel": "AA"
+        },
+        {
           "gameId": "57458",
           "date": "12/06/26",
           "day": "Sun",
@@ -6179,8 +6179,8 @@
         }
       ],
       "teamLinks": {
-        "Reno Ice 12AA": "https://stats.caha.timetoscore.com/display-schedule?team=3658&season=33&league=3&stat_class=1",
         "Santa Clara Blackhawks 12A": "https://stats.caha.timetoscore.com/display-schedule?team=75&season=33&league=3&stat_class=1",
+        "Reno Ice 12AA": "https://stats.caha.timetoscore.com/display-schedule?team=3658&season=33&league=3&stat_class=1",
         "Cupertino Cougars 12AA": "https://stats.caha.timetoscore.com/display-schedule?team=371&season=33&league=3&stat_class=1"
       }
     },
@@ -6193,7 +6193,7 @@
           "teams": [
             {
               "name": "San Jose Jr. Sharks 14A-1",
-              "rating": 8.9,
+              "rating": 8.886,
               "rank": 1,
               "tier": "top",
               "gamesPlayed": 12,
@@ -6204,15 +6204,15 @@
               "goalsFor": 58,
               "goalsAgainst": 21,
               "goalDiff": 37,
-              "offense": 0.69,
-              "defense": 1.885,
-              "experimentalRating": 8.665,
+              "offense": 0.601,
+              "defense": 1.96,
+              "experimentalRating": 8.651,
               "experimentalRank": 1,
               "experimentalTier": "top"
             },
             {
               "name": "Stockton Colts 14A",
-              "rating": 7.901,
+              "rating": 7.9,
               "rank": 2,
               "tier": "top",
               "gamesPlayed": 7,
@@ -6223,15 +6223,15 @@
               "goalsFor": 29,
               "goalsAgainst": 17,
               "goalDiff": 12,
-              "offense": 0.698,
-              "defense": 1.074,
-              "experimentalRating": 7.862,
+              "offense": 0.662,
+              "defense": 1.109,
+              "experimentalRating": 7.861,
               "experimentalRank": 2,
               "experimentalTier": "top"
             },
             {
               "name": "Reno Ice 14A",
-              "rating": 7.074,
+              "rating": 7.064,
               "rank": 3,
               "tier": "mid",
               "gamesPlayed": 10,
@@ -6242,15 +6242,15 @@
               "goalsFor": 34,
               "goalsAgainst": 22,
               "goalDiff": 12,
-              "offense": -0.38,
-              "defense": 1.298,
-              "experimentalRating": 7.008,
+              "offense": -0.458,
+              "defense": 1.357,
+              "experimentalRating": 6.989,
               "experimentalRank": 3,
               "experimentalTier": "mid"
             },
             {
               "name": "North Bay Falcons",
-              "rating": 6.92,
+              "rating": 6.872,
               "rank": 4,
               "tier": "mid",
               "gamesPlayed": 6,
@@ -6261,15 +6261,15 @@
               "goalsFor": 21,
               "goalsAgainst": 23,
               "goalDiff": -2,
-              "offense": 0.333,
-              "defense": 0.364,
-              "experimentalRating": 6.787,
+              "offense": 0.305,
+              "defense": 0.346,
+              "experimentalRating": 6.741,
               "experimentalRank": 4,
               "experimentalTier": "mid"
             },
             {
               "name": "Santa Rosa Flyers 14A",
-              "rating": 6.422,
+              "rating": 6.437,
               "rank": 5,
               "tier": "mid",
               "gamesPlayed": 9,
@@ -6280,15 +6280,15 @@
               "goalsFor": 22,
               "goalsAgainst": 16,
               "goalDiff": 6,
-              "offense": -1.023,
-              "defense": 1.419,
-              "experimentalRating": 6.486,
+              "offense": -1.062,
+              "defense": 1.46,
+              "experimentalRating": 6.488,
               "experimentalRank": 5,
               "experimentalTier": "mid"
             },
             {
               "name": "Tri-Valley Blue Devils 14A",
-              "rating": 6.22,
+              "rating": 6.23,
               "rank": 6,
               "tier": "mid",
               "gamesPlayed": 7,
@@ -6299,15 +6299,15 @@
               "goalsFor": 25,
               "goalsAgainst": 20,
               "goalDiff": 5,
-              "offense": -0.363,
-              "defense": 0.56,
-              "experimentalRating": 6.287,
+              "offense": -0.442,
+              "defense": 0.647,
+              "experimentalRating": 6.295,
               "experimentalRank": 7,
               "experimentalTier": "mid"
             },
             {
               "name": "Capital Thunder 14A",
-              "rating": 6.056,
+              "rating": 6.086,
               "rank": 7,
               "tier": "mid",
               "gamesPlayed": 9,
@@ -6318,85 +6318,85 @@
               "goalsFor": 52,
               "goalsAgainst": 39,
               "goalDiff": 13,
-              "offense": 0.999,
-              "defense": -0.795,
-              "experimentalRating": 6.294,
+              "offense": 0.945,
+              "defense": -0.707,
+              "experimentalRating": 6.328,
               "experimentalRank": 6,
               "experimentalTier": "mid"
             },
             {
               "name": "Oakland Bears 14A",
-              "rating": 5.796,
+              "rating": 5.721,
               "rank": 8,
               "tier": "mid",
-              "gamesPlayed": 8,
-              "wins": 3,
+              "gamesPlayed": 9,
+              "wins": 4,
               "losses": 4,
               "ties": 1,
-              "points": 7,
-              "goalsFor": 33,
-              "goalsAgainst": 34,
-              "goalDiff": -1,
-              "offense": 0.228,
-              "defense": -0.963,
-              "experimentalRating": 5.355,
+              "points": 9,
+              "goalsFor": 41,
+              "goalsAgainst": 41,
+              "goalDiff": 0,
+              "offense": 0.373,
+              "defense": -1.203,
+              "experimentalRating": 5.26,
               "experimentalRank": 9,
               "experimentalTier": "mid"
             },
             {
               "name": "San Jose Jr. Sharks 14A-2",
-              "rating": 5.723,
+              "rating": 5.63,
               "rank": 9,
               "tier": "mid",
-              "gamesPlayed": 14,
-              "wins": 4,
+              "gamesPlayed": 15,
+              "wins": 5,
               "losses": 9,
               "ties": 1,
-              "points": 9,
-              "goalsFor": 61,
-              "goalsAgainst": 68,
-              "goalDiff": -7,
-              "offense": 0.764,
-              "defense": -1.232,
-              "experimentalRating": 5.622,
+              "points": 11,
+              "goalsFor": 67,
+              "goalsAgainst": 72,
+              "goalDiff": -5,
+              "offense": 0.701,
+              "defense": -1.249,
+              "experimentalRating": 5.542,
               "experimentalRank": 8,
               "experimentalTier": "mid"
             },
             {
               "name": "San Francisco Sabercats 14A",
-              "rating": 3.85,
+              "rating": 3.921,
               "rank": 10,
               "tier": "low",
-              "gamesPlayed": 8,
+              "gamesPlayed": 9,
               "wins": 1,
-              "losses": 6,
+              "losses": 7,
               "ties": 1,
               "points": 3,
-              "goalsFor": 24,
-              "goalsAgainst": 50,
-              "goalDiff": -26,
-              "offense": -0.259,
-              "defense": -1.53,
-              "experimentalRating": 4.301,
+              "goalsFor": 31,
+              "goalsAgainst": 58,
+              "goalDiff": -27,
+              "offense": -0.009,
+              "defense": -1.691,
+              "experimentalRating": 4.39,
               "experimentalRank": 10,
               "experimentalTier": "low"
             },
             {
               "name": "Vacaville Jets 14A",
-              "rating": 2.129,
+              "rating": 2.243,
               "rank": 11,
               "tier": "low",
-              "gamesPlayed": 8,
+              "gamesPlayed": 9,
               "wins": 1,
-              "losses": 7,
+              "losses": 8,
               "ties": 0,
               "points": 2,
-              "goalsFor": 13,
-              "goalsAgainst": 62,
-              "goalDiff": -49,
-              "offense": -1.687,
-              "defense": -2.08,
-              "experimentalRating": 2.323,
+              "goalsFor": 17,
+              "goalsAgainst": 68,
+              "goalDiff": -51,
+              "offense": -1.617,
+              "defense": -2.029,
+              "experimentalRating": 2.444,
               "experimentalRank": 11,
               "experimentalTier": "low"
             }
@@ -6579,7 +6579,7 @@
           "teams": [
             {
               "name": "San Jose Jr. Sharks 14A-1",
-              "rating": 2.184,
+              "rating": 2.189,
               "rank": 1,
               "tier": "top",
               "gamesPlayed": 7,
@@ -6590,9 +6590,9 @@
               "goalsFor": 36,
               "goalsAgainst": 15,
               "goalDiff": 21,
-              "offense": 0.737,
-              "defense": 1.178,
-              "experimentalRating": 1.915,
+              "offense": 0.635,
+              "defense": 1.29,
+              "experimentalRating": 1.925,
               "experimentalRank": 1,
               "experimentalTier": "top"
             },
@@ -6609,15 +6609,15 @@
               "goalsFor": 25,
               "goalsAgainst": 12,
               "goalDiff": 13,
-              "offense": -0.136,
-              "defense": 1.619,
-              "experimentalRating": 1.483,
+              "offense": -0.185,
+              "defense": 1.658,
+              "experimentalRating": 1.473,
               "experimentalRank": 2,
               "experimentalTier": "top"
             },
             {
               "name": "Stockton Colts 14A",
-              "rating": 1.326,
+              "rating": 1.301,
               "rank": 3,
               "tier": "top",
               "gamesPlayed": 5,
@@ -6628,15 +6628,15 @@
               "goalsFor": 17,
               "goalsAgainst": 12,
               "goalDiff": 5,
-              "offense": -0.173,
-              "defense": 1.232,
-              "experimentalRating": 1.059,
+              "offense": -0.222,
+              "defense": 1.262,
+              "experimentalRating": 1.04,
               "experimentalRank": 3,
               "experimentalTier": "top"
             },
             {
               "name": "Santa Rosa Flyers 14A",
-              "rating": 0.476,
+              "rating": 0.494,
               "rank": 4,
               "tier": "mid",
               "gamesPlayed": 9,
@@ -6647,34 +6647,34 @@
               "goalsFor": 22,
               "goalsAgainst": 16,
               "goalDiff": 6,
-              "offense": -0.996,
-              "defense": 1.516,
-              "experimentalRating": 0.52,
+              "offense": -1.018,
+              "defense": 1.544,
+              "experimentalRating": 0.526,
               "experimentalRank": 5,
               "experimentalTier": "top"
             },
             {
               "name": "San Jose Jr. Sharks 14A-2",
-              "rating": 0.465,
+              "rating": 0.283,
               "rank": 5,
               "tier": "mid",
-              "gamesPlayed": 8,
-              "wins": 4,
+              "gamesPlayed": 9,
+              "wins": 5,
               "losses": 3,
               "ties": 1,
-              "points": 9,
-              "goalsFor": 48,
-              "goalsAgainst": 37,
-              "goalDiff": 11,
-              "offense": 1.592,
-              "defense": -1.148,
-              "experimentalRating": 0.444,
-              "experimentalRank": 6,
+              "points": 11,
+              "goalsFor": 54,
+              "goalsAgainst": 41,
+              "goalDiff": 13,
+              "offense": 1.446,
+              "defense": -1.176,
+              "experimentalRating": 0.27,
+              "experimentalRank": 7,
               "experimentalTier": "top"
             },
             {
               "name": "Capital Thunder 14A",
-              "rating": 0.232,
+              "rating": 0.266,
               "rank": 6,
               "tier": "mid",
               "gamesPlayed": 8,
@@ -6685,15 +6685,15 @@
               "goalsFor": 49,
               "goalsAgainst": 33,
               "goalDiff": 16,
-              "offense": 1.056,
-              "defense": -0.512,
-              "experimentalRating": 0.544,
+              "offense": 1.019,
+              "defense": -0.437,
+              "experimentalRating": 0.582,
               "experimentalRank": 4,
               "experimentalTier": "top"
             },
             {
               "name": "Tri-Valley Blue Devils 14A",
-              "rating": 0.227,
+              "rating": 0.232,
               "rank": 7,
               "tier": "mid",
               "gamesPlayed": 7,
@@ -6704,66 +6704,66 @@
               "goalsFor": 25,
               "goalsAgainst": 20,
               "goalDiff": 5,
-              "offense": -0.422,
-              "defense": 0.722,
-              "experimentalRating": 0.3,
-              "experimentalRank": 7,
+              "offense": -0.487,
+              "defense": 0.79,
+              "experimentalRating": 0.303,
+              "experimentalRank": 6,
               "experimentalTier": "top"
             },
             {
               "name": "Oakland Bears 14A",
-              "rating": -0.416,
+              "rating": -0.498,
               "rank": 8,
               "tier": "mid",
-              "gamesPlayed": 7,
-              "wins": 2,
+              "gamesPlayed": 8,
+              "wins": 3,
               "losses": 4,
               "ties": 1,
-              "points": 5,
-              "goalsFor": 31,
-              "goalsAgainst": 33,
-              "goalDiff": -2,
-              "offense": 0.281,
-              "defense": -1.208,
-              "experimentalRating": -0.927,
+              "points": 7,
+              "goalsFor": 39,
+              "goalsAgainst": 40,
+              "goalDiff": -1,
+              "offense": 0.451,
+              "defense": -1.474,
+              "experimentalRating": -1.023,
               "experimentalRank": 8,
               "experimentalTier": "mid"
             },
             {
               "name": "San Francisco Sabercats 14A",
-              "rating": -2.274,
+              "rating": -2.222,
               "rank": 9,
               "tier": "low",
-              "gamesPlayed": 8,
+              "gamesPlayed": 9,
               "wins": 1,
-              "losses": 6,
+              "losses": 7,
               "ties": 1,
               "points": 3,
-              "goalsFor": 24,
-              "goalsAgainst": 50,
-              "goalDiff": -26,
-              "offense": -0.363,
-              "defense": -1.491,
-              "experimentalRating": -1.854,
+              "goalsFor": 31,
+              "goalsAgainst": 58,
+              "goalDiff": -27,
+              "offense": -0.124,
+              "defense": -1.66,
+              "experimentalRating": -1.784,
               "experimentalRank": 9,
               "experimentalTier": "mid"
             },
             {
               "name": "Vacaville Jets 14A",
-              "rating": -3.748,
+              "rating": -3.572,
               "rank": 10,
               "tier": "low",
-              "gamesPlayed": 8,
+              "gamesPlayed": 9,
               "wins": 1,
-              "losses": 7,
+              "losses": 8,
               "ties": 0,
               "points": 2,
-              "goalsFor": 13,
-              "goalsAgainst": 62,
-              "goalDiff": -49,
-              "offense": -1.575,
-              "defense": -1.909,
-              "experimentalRating": -3.484,
+              "goalsFor": 17,
+              "goalsAgainst": 68,
+              "goalDiff": -51,
+              "offense": -1.516,
+              "defense": -1.798,
+              "experimentalRating": -3.314,
               "experimentalRank": 10,
               "experimentalTier": "low"
             }
@@ -6877,36 +6877,6 @@
         }
       },
       "games": [
-        {
-          "gameId": "57644",
-          "date": "12/06/26",
-          "day": "Sun",
-          "time": "12:30PM",
-          "rink": "Oakland NHL",
-          "type": "Regular",
-          "away": "San Francisco Sabercats 14A",
-          "home": "Oakland Bears 14A",
-          "awayGoals": null,
-          "homeGoals": null,
-          "played": false,
-          "ageLabel": "14U",
-          "levelLabel": "A"
-        },
-        {
-          "gameId": "60164",
-          "date": "12/06/26",
-          "day": "Sun",
-          "time": "4:15PM",
-          "rink": "Fremont",
-          "type": "Regular",
-          "away": "Vacaville Jets 14A",
-          "home": "San Jose Jr. Sharks 14A-2",
-          "awayGoals": null,
-          "homeGoals": null,
-          "played": false,
-          "ageLabel": "14U",
-          "levelLabel": "A"
-        },
         {
           "gameId": "61008",
           "date": "12/12/26",
@@ -7688,6 +7658,36 @@
           "levelLabel": "A"
         },
         {
+          "gameId": "60164",
+          "date": "12/06/26",
+          "day": "Sun",
+          "time": "4:15PM",
+          "rink": "Fremont",
+          "type": "Regular",
+          "away": "Vacaville Jets 14A",
+          "home": "San Jose Jr. Sharks 14A-2",
+          "awayGoals": 4,
+          "homeGoals": 6,
+          "played": true,
+          "ageLabel": "14U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "57644",
+          "date": "12/06/26",
+          "day": "Sun",
+          "time": "12:30PM",
+          "rink": "Oakland NHL",
+          "type": "Regular",
+          "away": "San Francisco Sabercats 14A",
+          "home": "Oakland Bears 14A",
+          "awayGoals": 7,
+          "homeGoals": 8,
+          "played": true,
+          "ageLabel": "14U",
+          "levelLabel": "A"
+        },
+        {
           "gameId": "57393",
           "date": "12/05/26",
           "day": "Sat",
@@ -8439,13 +8439,13 @@
         }
       ],
       "teamLinks": {
-        "San Francisco Sabercats 14A": "https://stats.caha.timetoscore.com/display-schedule?team=545&season=33&league=3&stat_class=1",
+        "Vacaville Jets 14A": "https://stats.caha.timetoscore.com/display-schedule?team=320&season=33&league=3&stat_class=1",
         "Capital Thunder 14A": "https://stats.caha.timetoscore.com/display-schedule?team=132&season=33&league=3&stat_class=1",
-        "Stockton Colts 14A": "https://stats.caha.timetoscore.com/display-schedule?team=33&season=33&league=3&stat_class=1",
-        "Oakland Bears 14A": "https://stats.caha.timetoscore.com/display-schedule?team=84&season=33&league=3&stat_class=1",
         "Reno Ice 14A": "https://stats.caha.timetoscore.com/display-schedule?team=3659&season=33&league=3&stat_class=1",
+        "Stockton Colts 14A": "https://stats.caha.timetoscore.com/display-schedule?team=33&season=33&league=3&stat_class=1",
+        "San Francisco Sabercats 14A": "https://stats.caha.timetoscore.com/display-schedule?team=545&season=33&league=3&stat_class=1",
         "Santa Rosa Flyers 14A": "https://stats.caha.timetoscore.com/display-schedule?team=37&season=33&league=3&stat_class=1",
-        "Vacaville Jets 14A": "https://stats.caha.timetoscore.com/display-schedule?team=320&season=33&league=3&stat_class=1"
+        "Oakland Bears 14A": "https://stats.caha.timetoscore.com/display-schedule?team=84&season=33&league=3&stat_class=1"
       }
     },
     {
@@ -10143,10 +10143,10 @@
       ],
       "teamLinks": {
         "Vacaville Jets 16A": "https://stats.caha.timetoscore.com/display-schedule?team=3660&season=33&league=3&stat_class=1",
-        "Reno Ice 16A": "https://stats.caha.timetoscore.com/display-schedule?team=4560&season=33&league=3&stat_class=1",
+        "Santa Clara Blackhawks 16A": "https://stats.caha.timetoscore.com/display-schedule?team=71&season=33&league=3&stat_class=1",
         "San Francisco Sabercats 16A": "https://stats.caha.timetoscore.com/display-schedule?team=3103&season=33&league=3&stat_class=1",
         "Cupertino Cougars 16A": "https://stats.caha.timetoscore.com/display-schedule?team=122&season=33&league=3&stat_class=1",
-        "Santa Clara Blackhawks 16A": "https://stats.caha.timetoscore.com/display-schedule?team=71&season=33&league=3&stat_class=1"
+        "Reno Ice 16A": "https://stats.caha.timetoscore.com/display-schedule?team=4560&season=33&league=3&stat_class=1"
       }
     },
     {
@@ -10196,7 +10196,7 @@
             },
             {
               "name": "Fresno Jr. Monsters 12A",
-              "rating": 8.811,
+              "rating": 8.814,
               "rank": 3,
               "tier": "top",
               "gamesPlayed": 9,
@@ -10209,7 +10209,7 @@
               "goalDiff": -29,
               "offense": 0.487,
               "defense": -0.501,
-              "experimentalRating": 9.193,
+              "experimentalRating": 9.192,
               "experimentalRank": 2,
               "experimentalTier": "top"
             },
@@ -11853,12 +11853,12 @@
       ],
       "teamLinks": {
         "San Mateo Black Stars 12BB": "https://stats.caha.timetoscore.com/display-schedule?team=79&season=33&league=3&stat_class=1",
-        "Santa Clara Blackhawks 12BB": "https://stats.caha.timetoscore.com/display-schedule?team=76&season=33&league=3&stat_class=1",
-        "San Francisco Sabercats 12BB": "https://stats.caha.timetoscore.com/display-schedule?team=63&season=33&league=3&stat_class=1",
         "Lake Tahoe Grizzlies 12BB": "https://stats.caha.timetoscore.com/display-schedule?team=668&season=33&league=3&stat_class=1",
         "Oakland Bears 12BB": "https://stats.caha.timetoscore.com/display-schedule?team=693&season=33&league=3&stat_class=1",
-        "Delta Knights 12AA": "https://stats.caha.timetoscore.com/display-schedule?team=4344&season=33&league=3&stat_class=1",
-        "Stockton Colts 12BB": "https://stats.caha.timetoscore.com/display-schedule?team=365&season=33&league=3&stat_class=1"
+        "Stockton Colts 12BB": "https://stats.caha.timetoscore.com/display-schedule?team=365&season=33&league=3&stat_class=1",
+        "San Francisco Sabercats 12BB": "https://stats.caha.timetoscore.com/display-schedule?team=63&season=33&league=3&stat_class=1",
+        "Santa Clara Blackhawks 12BB": "https://stats.caha.timetoscore.com/display-schedule?team=76&season=33&league=3&stat_class=1",
+        "Delta Knights 12AA": "https://stats.caha.timetoscore.com/display-schedule?team=4344&season=33&league=3&stat_class=1"
       }
     },
     {
@@ -11870,26 +11870,26 @@
           "teams": [
             {
               "name": "Tri-Valley Blue Devils 10A-2",
-              "rating": 22.07,
+              "rating": 22.512,
               "rank": 1,
               "tier": "top",
-              "gamesPlayed": 8,
-              "wins": 4,
+              "gamesPlayed": 9,
+              "wins": 5,
               "losses": 4,
               "ties": 0,
-              "points": 8,
-              "goalsFor": 35,
+              "points": 10,
+              "goalsFor": 42,
               "goalsAgainst": 38,
-              "goalDiff": -3,
-              "offense": 2.973,
-              "defense": 2.373,
-              "experimentalRating": 21.68,
+              "goalDiff": 4,
+              "offense": 2.94,
+              "defense": 2.353,
+              "experimentalRating": 22.109,
               "experimentalRank": 1,
               "experimentalTier": "top"
             },
             {
               "name": "Oakland Bears 10BB",
-              "rating": 21.157,
+              "rating": 21.099,
               "rank": 2,
               "tier": "top",
               "gamesPlayed": 13,
@@ -11900,15 +11900,15 @@
               "goalsFor": 120,
               "goalsAgainst": 35,
               "goalDiff": 85,
-              "offense": 1.91,
-              "defense": 1.154,
-              "experimentalRating": 19.215,
+              "offense": 1.895,
+              "defense": 1.124,
+              "experimentalRating": 19.153,
               "experimentalRank": 3,
               "experimentalTier": "top"
             },
             {
               "name": "Reno Ice 10BB",
-              "rating": 20.232,
+              "rating": 20.477,
               "rank": 3,
               "tier": "top",
               "gamesPlayed": 8,
@@ -11919,34 +11919,34 @@
               "goalsFor": 65,
               "goalsAgainst": 19,
               "goalDiff": 46,
-              "offense": 2.197,
-              "defense": 1.056,
-              "experimentalRating": 19.386,
+              "offense": 2.294,
+              "defense": 1.124,
+              "experimentalRating": 19.558,
               "experimentalRank": 2,
               "experimentalTier": "top"
             },
             {
               "name": "San Jose Jr. Sharks 10BB-2",
-              "rating": 19.231,
+              "rating": 18.518,
               "rank": 4,
-              "tier": "top",
-              "gamesPlayed": 11,
+              "tier": "mid",
+              "gamesPlayed": 12,
               "wins": 7,
-              "losses": 2,
+              "losses": 3,
               "ties": 2,
               "points": 16,
               "goalsFor": 58,
-              "goalsAgainst": 23,
-              "goalDiff": 35,
-              "offense": 0.396,
-              "defense": 1.912,
-              "experimentalRating": 18.394,
+              "goalsAgainst": 28,
+              "goalDiff": 30,
+              "offense": 0.078,
+              "defense": 1.698,
+              "experimentalRating": 17.808,
               "experimentalRank": 4,
-              "experimentalTier": "top"
+              "experimentalTier": "mid"
             },
             {
               "name": "Anaheim Jr. Ducks 10BB-1",
-              "rating": 18.41,
+              "rating": 18.388,
               "rank": 5,
               "tier": "mid",
               "gamesPlayed": 4,
@@ -11957,15 +11957,15 @@
               "goalsFor": 21,
               "goalsAgainst": 16,
               "goalDiff": 5,
-              "offense": 0.587,
-              "defense": 0.378,
-              "experimentalRating": 17.044,
+              "offense": 0.613,
+              "defense": 0.361,
+              "experimentalRating": 17.048,
               "experimentalRank": 5,
               "experimentalTier": "mid"
             },
             {
               "name": "Santa Rosa Flyers 10BB",
-              "rating": 17.376,
+              "rating": 17.417,
               "rank": 6,
               "tier": "mid",
               "gamesPlayed": 8,
@@ -11976,15 +11976,15 @@
               "goalsFor": 45,
               "goalsAgainst": 41,
               "goalDiff": 4,
-              "offense": 0.57,
-              "defense": -0.277,
-              "experimentalRating": 16.428,
-              "experimentalRank": 8,
+              "offense": 0.584,
+              "defense": -0.294,
+              "experimentalRating": 16.416,
+              "experimentalRank": 9,
               "experimentalTier": "mid"
             },
             {
               "name": "Vacaville Jets 10BB",
-              "rating": 17.301,
+              "rating": 17.371,
               "rank": 7,
               "tier": "mid",
               "gamesPlayed": 8,
@@ -11995,15 +11995,15 @@
               "goalsFor": 53,
               "goalsAgainst": 44,
               "goalDiff": 9,
-              "offense": 1.343,
-              "defense": -0.694,
-              "experimentalRating": 16.833,
+              "offense": 1.329,
+              "defense": -0.697,
+              "experimentalRating": 16.805,
               "experimentalRank": 6,
               "experimentalTier": "mid"
             },
             {
               "name": "Capital Thunder 10BB",
-              "rating": 17.143,
+              "rating": 17.154,
               "rank": 8,
               "tier": "mid",
               "gamesPlayed": 8,
@@ -12014,36 +12014,36 @@
               "goalsFor": 31,
               "goalsAgainst": 30,
               "goalDiff": 1,
-              "offense": -0.719,
-              "defense": 1.135,
-              "experimentalRating": 16.717,
-              "experimentalRank": 7,
+              "offense": -0.742,
+              "defense": 1.094,
+              "experimentalRating": 16.638,
+              "experimentalRank": 8,
               "experimentalTier": "mid"
             },
             {
               "name": "San Jose Jr. Sharks 10BB-1",
-              "rating": 16.205,
+              "rating": 16.833,
               "rank": 9,
               "tier": "mid",
-              "gamesPlayed": 10,
-              "wins": 4,
+              "gamesPlayed": 11,
+              "wins": 5,
               "losses": 4,
               "ties": 2,
-              "points": 10,
-              "goalsFor": 38,
+              "points": 12,
+              "goalsFor": 43,
               "goalsAgainst": 47,
-              "goalDiff": -9,
-              "offense": -0.26,
-              "defense": 0.271,
-              "experimentalRating": 16.044,
-              "experimentalRank": 9,
+              "goalDiff": -4,
+              "offense": -0.018,
+              "defense": 0.625,
+              "experimentalRating": 16.691,
+              "experimentalRank": 7,
               "experimentalTier": "mid"
             },
             {
               "name": "Santa Clara Blackhawks 10BB",
-              "rating": 16.092,
+              "rating": 15.992,
               "rank": 10,
-              "tier": "mid",
+              "tier": "low",
               "gamesPlayed": 7,
               "wins": 3,
               "losses": 3,
@@ -12052,15 +12052,15 @@
               "goalsFor": 23,
               "goalsAgainst": 32,
               "goalDiff": -9,
-              "offense": -0.387,
-              "defense": -0.087,
-              "experimentalRating": 15.659,
+              "offense": -0.447,
+              "defense": -0.179,
+              "experimentalRating": 15.486,
               "experimentalRank": 10,
-              "experimentalTier": "mid"
+              "experimentalTier": "low"
             },
             {
               "name": "Tri-Valley Lady Blue Devils 10BB",
-              "rating": 15.496,
+              "rating": 15.56,
               "rank": 11,
               "tier": "low",
               "gamesPlayed": 9,
@@ -12071,15 +12071,15 @@
               "goalsFor": 36,
               "goalsAgainst": 40,
               "goalDiff": -4,
-              "offense": -0.947,
-              "defense": -0.262,
-              "experimentalRating": 14.957,
+              "offense": -0.97,
+              "defense": -0.276,
+              "experimentalRating": 14.909,
               "experimentalRank": 12,
               "experimentalTier": "low"
             },
             {
               "name": "Lake Tahoe Grizzlies 10BB",
-              "rating": 15.303,
+              "rating": 15.464,
               "rank": 12,
               "tier": "low",
               "gamesPlayed": 8,
@@ -12090,15 +12090,15 @@
               "goalsFor": 24,
               "goalsAgainst": 39,
               "goalDiff": -15,
-              "offense": -1.133,
-              "defense": 0.117,
-              "experimentalRating": 15.11,
+              "offense": -1.084,
+              "defense": 0.163,
+              "experimentalRating": 15.207,
               "experimentalRank": 11,
               "experimentalTier": "low"
             },
             {
               "name": "San Francisco Sabercats 10BB",
-              "rating": 14.892,
+              "rating": 14.939,
               "rank": 13,
               "tier": "low",
               "gamesPlayed": 9,
@@ -12109,9 +12109,9 @@
               "goalsFor": 28,
               "goalsAgainst": 60,
               "goalDiff": -32,
-              "offense": -0.909,
-              "defense": -0.501,
-              "experimentalRating": 14.712,
+              "offense": -0.885,
+              "defense": -0.492,
+              "experimentalRating": 14.741,
               "experimentalRank": 13,
               "experimentalTier": "low"
             },
@@ -12128,15 +12128,15 @@
               "goalsFor": 83,
               "goalsAgainst": 50,
               "goalDiff": 33,
-              "offense": -2.508,
-              "defense": -1.765,
+              "offense": -2.483,
+              "defense": -1.782,
               "experimentalRating": 13.583,
               "experimentalRank": 15,
               "experimentalTier": "low"
             },
             {
               "name": "Fresno Jr. Monsters 10BB",
-              "rating": 14.442,
+              "rating": 14.513,
               "rank": 15,
               "tier": "low",
               "gamesPlayed": 9,
@@ -12147,15 +12147,15 @@
               "goalsFor": 31,
               "goalsAgainst": 63,
               "goalDiff": -32,
-              "offense": -0.779,
-              "defense": -0.88,
-              "experimentalRating": 14.505,
+              "offense": -0.787,
+              "defense": -0.874,
+              "experimentalRating": 14.494,
               "experimentalRank": 14,
               "experimentalTier": "low"
             },
             {
               "name": "Stockton Colts 10BB",
-              "rating": 13.004,
+              "rating": 13.052,
               "rank": 16,
               "tier": "low",
               "gamesPlayed": 9,
@@ -12166,15 +12166,15 @@
               "goalsFor": 30,
               "goalsAgainst": 79,
               "goalDiff": -49,
-              "offense": -0.85,
-              "defense": -2.08,
-              "experimentalRating": 13.242,
+              "offense": -0.861,
+              "defense": -2.092,
+              "experimentalRating": 13.207,
               "experimentalRank": 16,
               "experimentalTier": "low"
             },
             {
               "name": "Bakersfield Jr. Condors 10BB",
-              "rating": 12.655,
+              "rating": 12.642,
               "rank": 17,
               "tier": "low",
               "gamesPlayed": 4,
@@ -12185,9 +12185,9 @@
               "goalsFor": 10,
               "goalsAgainst": 29,
               "goalDiff": -19,
-              "offense": -1.483,
-              "defense": -1.848,
-              "experimentalRating": 12.717,
+              "offense": -1.456,
+              "defense": -1.855,
+              "experimentalRating": 12.737,
               "experimentalRank": 17,
               "experimentalTier": "low"
             }
@@ -12240,9 +12240,28 @@
         "Exhibition": {
           "teams": [
             {
-              "name": "Reno Ice 10BB",
-              "rating": 3.667,
+              "name": "San Jose Jr. Sharks 10BB-1",
+              "rating": 5.269,
               "rank": 1,
+              "tier": "top",
+              "gamesPlayed": 2,
+              "wins": 2,
+              "losses": 0,
+              "ties": 0,
+              "points": 4,
+              "goalsFor": 10,
+              "goalsAgainst": 4,
+              "goalDiff": 6,
+              "offense": 2.342,
+              "defense": 3.49,
+              "experimentalRating": 5.832,
+              "experimentalRank": 1,
+              "experimentalTier": "top"
+            },
+            {
+              "name": "Reno Ice 10BB",
+              "rating": 4.509,
+              "rank": 2,
               "tier": "top",
               "gamesPlayed": 4,
               "wins": 3,
@@ -12252,17 +12271,17 @@
               "goalsFor": 29,
               "goalsAgainst": 10,
               "goalDiff": 19,
-              "offense": 2.99,
-              "defense": 0.47,
-              "experimentalRating": 3.46,
-              "experimentalRank": 3,
+              "offense": 3.239,
+              "defense": 0.885,
+              "experimentalRating": 4.124,
+              "experimentalRank": 2,
               "experimentalTier": "top"
             },
             {
               "name": "Oakland Bears 10BB",
-              "rating": 3.115,
-              "rank": 2,
-              "tier": "top",
+              "rating": 2.653,
+              "rank": 3,
+              "tier": "mid",
               "gamesPlayed": 4,
               "wins": 4,
               "losses": 0,
@@ -12271,55 +12290,17 @@
               "goalsFor": 46,
               "goalsAgainst": 17,
               "goalDiff": 29,
-              "offense": 1.033,
-              "defense": -0.984,
-              "experimentalRating": 0.049,
+              "offense": 1.09,
+              "defense": -0.903,
+              "experimentalRating": 0.187,
               "experimentalRank": 6,
               "experimentalTier": "mid"
             },
             {
-              "name": "San Jose Jr. Sharks 10BB-2",
-              "rating": 2.085,
-              "rank": 3,
-              "tier": "top",
-              "gamesPlayed": 1,
-              "wins": 1,
-              "losses": 0,
-              "ties": 0,
-              "points": 2,
-              "goalsFor": 4,
-              "goalsAgainst": 0,
-              "goalDiff": 4,
-              "offense": 1.556,
-              "defense": 3.798,
-              "experimentalRating": 5.354,
-              "experimentalRank": 1,
-              "experimentalTier": "top"
-            },
-            {
-              "name": "San Jose Jr. Sharks 10BB-1",
-              "rating": 1.958,
-              "rank": 4,
-              "tier": "top",
-              "gamesPlayed": 1,
-              "wins": 1,
-              "losses": 0,
-              "ties": 0,
-              "points": 2,
-              "goalsFor": 5,
-              "goalsAgainst": 4,
-              "goalDiff": 1,
-              "offense": 1.115,
-              "defense": 2.601,
-              "experimentalRating": 3.716,
-              "experimentalRank": 2,
-              "experimentalTier": "top"
-            },
-            {
               "name": "Capital Thunder 10BB",
-              "rating": 1.836,
-              "rank": 5,
-              "tier": "top",
+              "rating": 1.775,
+              "rank": 4,
+              "tier": "mid",
               "gamesPlayed": 3,
               "wins": 2,
               "losses": 1,
@@ -12328,15 +12309,34 @@
               "goalsFor": 12,
               "goalsAgainst": 9,
               "goalDiff": 3,
-              "offense": -0.794,
-              "defense": 2.239,
-              "experimentalRating": 1.445,
-              "experimentalRank": 5,
+              "offense": -0.703,
+              "defense": 2.347,
+              "experimentalRating": 1.644,
+              "experimentalRank": 4,
+              "experimentalTier": "mid"
+            },
+            {
+              "name": "San Jose Jr. Sharks 10BB-2",
+              "rating": 1.643,
+              "rank": 5,
+              "tier": "mid",
+              "gamesPlayed": 2,
+              "wins": 1,
+              "losses": 1,
+              "ties": 0,
+              "points": 2,
+              "goalsFor": 4,
+              "goalsAgainst": 5,
+              "goalDiff": -1,
+              "offense": 0.453,
+              "defense": 2.251,
+              "experimentalRating": 2.704,
+              "experimentalRank": 3,
               "experimentalTier": "mid"
             },
             {
               "name": "Santa Clara Blackhawks 10BB",
-              "rating": 1.176,
+              "rating": 0.367,
               "rank": 6,
               "tier": "mid",
               "gamesPlayed": 2,
@@ -12347,15 +12347,15 @@
               "goalsFor": 6,
               "goalsAgainst": 5,
               "goalDiff": 1,
-              "offense": 0.426,
-              "defense": 1.999,
-              "experimentalRating": 2.425,
-              "experimentalRank": 4,
-              "experimentalTier": "top"
+              "offense": -0.374,
+              "defense": 1.492,
+              "experimentalRating": 1.118,
+              "experimentalRank": 5,
+              "experimentalTier": "mid"
             },
             {
               "name": "Vacaville Jets 10BB",
-              "rating": -0.098,
+              "rating": -0.427,
               "rank": 7,
               "tier": "mid",
               "gamesPlayed": 4,
@@ -12366,17 +12366,17 @@
               "goalsFor": 22,
               "goalsAgainst": 24,
               "goalDiff": -2,
-              "offense": 1.578,
-              "defense": -2.394,
-              "experimentalRating": -0.816,
+              "offense": 1.64,
+              "defense": -2.259,
+              "experimentalRating": -0.619,
               "experimentalRank": 7,
-              "experimentalTier": "mid"
+              "experimentalTier": "low"
             },
             {
               "name": "Tri-Valley Lady Blue Devils 10BB",
-              "rating": -0.503,
+              "rating": -1.034,
               "rank": 8,
-              "tier": "mid",
+              "tier": "low",
               "gamesPlayed": 4,
               "wins": 2,
               "losses": 2,
@@ -12385,15 +12385,15 @@
               "goalsFor": 16,
               "goalsAgainst": 17,
               "goalDiff": -1,
-              "offense": -0.046,
-              "defense": -0.973,
-              "experimentalRating": -1.019,
+              "offense": -0.156,
+              "defense": -1.089,
+              "experimentalRating": -1.245,
               "experimentalRank": 8,
-              "experimentalTier": "mid"
+              "experimentalTier": "low"
             },
             {
               "name": "Lake Tahoe Grizzlies 10BB",
-              "rating": -1.735,
+              "rating": -1.801,
               "rank": 9,
               "tier": "low",
               "gamesPlayed": 3,
@@ -12404,15 +12404,15 @@
               "goalsFor": 8,
               "goalsAgainst": 14,
               "goalDiff": -6,
-              "offense": -2.206,
-              "defense": 0.363,
-              "experimentalRating": -1.843,
+              "offense": -2.033,
+              "defense": 0.526,
+              "experimentalRating": -1.507,
               "experimentalRank": 9,
               "experimentalTier": "low"
             },
             {
               "name": "Santa Rosa Flyers 10BB",
-              "rating": -1.955,
+              "rating": -2.432,
               "rank": 10,
               "tier": "low",
               "gamesPlayed": 2,
@@ -12423,15 +12423,15 @@
               "goalsFor": 8,
               "goalsAgainst": 17,
               "goalDiff": -9,
-              "offense": -1.484,
-              "defense": -1.592,
-              "experimentalRating": -3.076,
+              "offense": -1.43,
+              "defense": -1.493,
+              "experimentalRating": -2.923,
               "experimentalRank": 11,
               "experimentalTier": "low"
             },
             {
               "name": "Fresno Jr. Monsters 10BB",
-              "rating": -2.678,
+              "rating": -2.822,
               "rank": 11,
               "tier": "low",
               "gamesPlayed": 3,
@@ -12442,15 +12442,15 @@
               "goalsFor": 10,
               "goalsAgainst": 22,
               "goalDiff": -12,
-              "offense": -1.541,
-              "defense": -1.247,
-              "experimentalRating": -2.788,
+              "offense": -1.477,
+              "defense": -1.168,
+              "experimentalRating": -2.645,
               "experimentalRank": 10,
               "experimentalTier": "low"
             },
             {
               "name": "Stockton Colts 10BB",
-              "rating": -3.257,
+              "rating": -3.708,
               "rank": 12,
               "tier": "low",
               "gamesPlayed": 3,
@@ -12461,15 +12461,15 @@
               "goalsFor": 13,
               "goalsAgainst": 24,
               "goalDiff": -11,
-              "offense": -0.577,
-              "defense": -2.785,
-              "experimentalRating": -3.362,
-              "experimentalRank": 12,
+              "offense": -0.608,
+              "defense": -2.736,
+              "experimentalRating": -3.344,
+              "experimentalRank": 13,
               "experimentalTier": "low"
             },
             {
               "name": "San Francisco Sabercats 10BB",
-              "rating": -3.61,
+              "rating": -3.991,
               "rank": 13,
               "tier": "low",
               "gamesPlayed": 2,
@@ -12480,10 +12480,10 @@
               "goalsFor": 4,
               "goalsAgainst": 20,
               "goalDiff": -16,
-              "offense": -2.049,
-              "defense": -1.494,
-              "experimentalRating": -3.543,
-              "experimentalRank": 13,
+              "offense": -1.982,
+              "defense": -1.345,
+              "experimentalRating": -3.327,
+              "experimentalRank": 12,
               "experimentalTier": "low"
             }
           ],
@@ -12905,21 +12905,6 @@
         }
       },
       "games": [
-        {
-          "gameId": "60160",
-          "date": "12/06/26",
-          "day": "Sun",
-          "time": "3:45PM",
-          "rink": "San Jose Grey",
-          "type": "Exhibition",
-          "away": "San Jose Jr. Sharks 10BB-1",
-          "home": "San Jose Jr. Sharks 10BB-2",
-          "awayGoals": null,
-          "homeGoals": null,
-          "played": false,
-          "ageLabel": "10U",
-          "levelLabel": "BB"
-        },
         {
           "gameId": "57394",
           "date": "12/12/26",
@@ -13727,6 +13712,21 @@
           "awayGoals": null,
           "homeGoals": null,
           "played": false,
+          "ageLabel": "10U",
+          "levelLabel": "BB"
+        },
+        {
+          "gameId": "60160",
+          "date": "12/06/26",
+          "day": "Sun",
+          "time": "3:45PM",
+          "rink": "San Jose Grey",
+          "type": "Exhibition",
+          "away": "San Jose Jr. Sharks 10BB-1",
+          "home": "San Jose Jr. Sharks 10BB-2",
+          "awayGoals": 5,
+          "homeGoals": 0,
+          "played": true,
           "ageLabel": "10U",
           "levelLabel": "BB"
         },
@@ -14707,15 +14707,15 @@
         }
       ],
       "teamLinks": {
-        "Reno Ice 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=3657&season=33&league=3&stat_class=1",
         "Oakland Bears 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=541&season=33&league=3&stat_class=1",
+        "Lake Tahoe Grizzlies 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=93&season=33&league=3&stat_class=1",
+        "Reno Ice 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=3657&season=33&league=3&stat_class=1",
+        "Vacaville Jets 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=694&season=33&league=3&stat_class=1",
         "Capital Thunder 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=136&season=33&league=3&stat_class=1",
-        "Santa Rosa Flyers 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=682&season=33&league=3&stat_class=1",
+        "San Francisco Sabercats 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=64&season=33&league=3&stat_class=1",
         "Stockton Colts 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=593&season=33&league=3&stat_class=1",
         "Santa Clara Blackhawks 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=77&season=33&league=3&stat_class=1",
-        "San Francisco Sabercats 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=64&season=33&league=3&stat_class=1",
-        "Lake Tahoe Grizzlies 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=93&season=33&league=3&stat_class=1",
-        "Vacaville Jets 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=694&season=33&league=3&stat_class=1"
+        "Santa Rosa Flyers 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=682&season=33&league=3&stat_class=1"
       }
     },
     {
@@ -14727,7 +14727,7 @@
           "teams": [
             {
               "name": "Rogue Valley Reign 14U",
-              "rating": 4.61,
+              "rating": 4.587,
               "rank": 1,
               "tier": "top",
               "gamesPlayed": 5,
@@ -14738,34 +14738,34 @@
               "goalsFor": 39,
               "goalsAgainst": 9,
               "goalDiff": 30,
-              "offense": 1.568,
-              "defense": 2.631,
-              "experimentalRating": 4.199,
+              "offense": 1.569,
+              "defense": 2.671,
+              "experimentalRating": 4.24,
               "experimentalRank": 1,
               "experimentalTier": "top"
             },
             {
               "name": "Tri-Valley Blue Devils 14BB",
-              "rating": 2.412,
+              "rating": 2.523,
               "rank": 2,
               "tier": "top",
-              "gamesPlayed": 7,
-              "wins": 6,
+              "gamesPlayed": 8,
+              "wins": 7,
               "losses": 0,
               "ties": 1,
-              "points": 13,
-              "goalsFor": 44,
-              "goalsAgainst": 22,
-              "goalDiff": 22,
-              "offense": 1.306,
-              "defense": 0.608,
-              "experimentalRating": 1.914,
-              "experimentalRank": 2,
+              "points": 15,
+              "goalsFor": 54,
+              "goalsAgainst": 28,
+              "goalDiff": 26,
+              "offense": 1.362,
+              "defense": 0.34,
+              "experimentalRating": 1.702,
+              "experimentalRank": 3,
               "experimentalTier": "top"
             },
             {
               "name": "Cupertino Cougars 14BB",
-              "rating": 2.213,
+              "rating": 2.201,
               "rank": 3,
               "tier": "top",
               "gamesPlayed": 11,
@@ -14776,15 +14776,15 @@
               "goalsFor": 70,
               "goalsAgainst": 36,
               "goalDiff": 34,
-              "offense": 0.528,
-              "defense": 1.229,
-              "experimentalRating": 1.757,
-              "experimentalRank": 3,
+              "offense": 0.493,
+              "defense": 1.283,
+              "experimentalRating": 1.776,
+              "experimentalRank": 2,
               "experimentalTier": "top"
             },
             {
               "name": "Fresno Jr. Monsters 14BB",
-              "rating": -0.417,
+              "rating": -0.412,
               "rank": 4,
               "tier": "mid",
               "gamesPlayed": 7,
@@ -14795,15 +14795,15 @@
               "goalsFor": 32,
               "goalsAgainst": 31,
               "goalDiff": 1,
-              "offense": 0.028,
-              "defense": -0.309,
-              "experimentalRating": -0.281,
+              "offense": -0.006,
+              "defense": -0.288,
+              "experimentalRating": -0.294,
               "experimentalRank": 4,
               "experimentalTier": "mid"
             },
             {
               "name": "San Mateo Black Stars 14BB",
-              "rating": -0.752,
+              "rating": -0.768,
               "rank": 5,
               "tier": "mid",
               "gamesPlayed": 11,
@@ -14814,34 +14814,34 @@
               "goalsFor": 62,
               "goalsAgainst": 61,
               "goalDiff": 1,
-              "offense": 0.051,
-              "defense": -0.844,
-              "experimentalRating": -0.793,
-              "experimentalRank": 5,
-              "experimentalTier": "mid"
-            },
-            {
-              "name": "Santa Clara Blackhawks 14BB",
-              "rating": -0.766,
-              "rank": 6,
-              "tier": "mid",
-              "gamesPlayed": 11,
-              "wins": 5,
-              "losses": 6,
-              "ties": 0,
-              "points": 10,
-              "goalsFor": 55,
-              "goalsAgainst": 63,
-              "goalDiff": -8,
-              "offense": 0.165,
-              "defense": -1.054,
-              "experimentalRating": -0.889,
+              "offense": 0.055,
+              "defense": -0.816,
+              "experimentalRating": -0.761,
               "experimentalRank": 6,
               "experimentalTier": "mid"
             },
             {
+              "name": "Santa Clara Blackhawks 14BB",
+              "rating": -0.834,
+              "rank": 6,
+              "tier": "mid",
+              "gamesPlayed": 12,
+              "wins": 5,
+              "losses": 7,
+              "ties": 0,
+              "points": 10,
+              "goalsFor": 61,
+              "goalsAgainst": 73,
+              "goalDiff": -12,
+              "offense": 0.327,
+              "defense": -1.078,
+              "experimentalRating": -0.751,
+              "experimentalRank": 5,
+              "experimentalTier": "mid"
+            },
+            {
               "name": "Oakland Bears 14BB",
-              "rating": -0.922,
+              "rating": -0.926,
               "rank": 7,
               "tier": "mid",
               "gamesPlayed": 13,
@@ -14852,15 +14852,15 @@
               "goalsFor": 60,
               "goalsAgainst": 68,
               "goalDiff": -8,
-              "offense": -0.591,
-              "defense": -0.404,
-              "experimentalRating": -0.995,
+              "offense": -0.648,
+              "defense": -0.344,
+              "experimentalRating": -0.992,
               "experimentalRank": 8,
               "experimentalTier": "mid"
             },
             {
               "name": "Lake Tahoe Grizzlies 14BB",
-              "rating": -0.974,
+              "rating": -0.96,
               "rank": 8,
               "tier": "mid",
               "gamesPlayed": 10,
@@ -14871,15 +14871,15 @@
               "goalsFor": 36,
               "goalsAgainst": 45,
               "goalDiff": -9,
-              "offense": -1.208,
-              "defense": 0.307,
-              "experimentalRating": -0.901,
+              "offense": -1.313,
+              "defense": 0.382,
+              "experimentalRating": -0.931,
               "experimentalRank": 7,
               "experimentalTier": "mid"
             },
             {
               "name": "Santa Rosa Flyers 14BB",
-              "rating": -5.403,
+              "rating": -5.411,
               "rank": 9,
               "tier": "low",
               "gamesPlayed": 9,
@@ -14890,9 +14890,9 @@
               "goalsFor": 25,
               "goalsAgainst": 88,
               "goalDiff": -63,
-              "offense": -1.846,
-              "defense": -2.163,
-              "experimentalRating": -4.009,
+              "offense": -1.839,
+              "defense": -2.15,
+              "experimentalRating": -3.989,
               "experimentalRank": 9,
               "experimentalTier": "low"
             }
@@ -14946,7 +14946,7 @@
           "teams": [
             {
               "name": "Cupertino Cougars 14BB",
-              "rating": 4.062,
+              "rating": 3.693,
               "rank": 1,
               "tier": "top",
               "gamesPlayed": 2,
@@ -14957,34 +14957,34 @@
               "goalsFor": 20,
               "goalsAgainst": 5,
               "goalDiff": 15,
-              "offense": 1.332,
-              "defense": 1.967,
-              "experimentalRating": 3.299,
+              "offense": 1.202,
+              "defense": 2.179,
+              "experimentalRating": 3.381,
               "experimentalRank": 1,
               "experimentalTier": "top"
             },
             {
               "name": "Tri-Valley Blue Devils 14BB",
-              "rating": 1.043,
+              "rating": 2.236,
               "rank": 2,
-              "tier": "mid",
-              "gamesPlayed": 1,
-              "wins": 1,
+              "tier": "top",
+              "gamesPlayed": 2,
+              "wins": 2,
               "losses": 0,
               "ties": 0,
-              "points": 2,
-              "goalsFor": 8,
-              "goalsAgainst": 6,
-              "goalDiff": 2,
-              "offense": 0.842,
-              "defense": -0.323,
-              "experimentalRating": 0.519,
-              "experimentalRank": 2,
+              "points": 4,
+              "goalsFor": 18,
+              "goalsAgainst": 12,
+              "goalDiff": 6,
+              "offense": 1.331,
+              "defense": -1.105,
+              "experimentalRating": 0.226,
+              "experimentalRank": 4,
               "experimentalTier": "mid"
             },
             {
               "name": "San Mateo Black Stars 14BB",
-              "rating": 0.464,
+              "rating": 0.229,
               "rank": 3,
               "tier": "mid",
               "gamesPlayed": 4,
@@ -14995,54 +14995,16 @@
               "goalsFor": 25,
               "goalsAgainst": 25,
               "goalDiff": 0,
-              "offense": 0.141,
-              "defense": 0.241,
-              "experimentalRating": 0.382,
-              "experimentalRank": 4,
-              "experimentalTier": "mid"
-            },
-            {
-              "name": "Oakland Bears 14BB",
-              "rating": 0.376,
-              "rank": 4,
-              "tier": "mid",
-              "gamesPlayed": 3,
-              "wins": 2,
-              "losses": 1,
-              "ties": 0,
-              "points": 4,
-              "goalsFor": 16,
-              "goalsAgainst": 10,
-              "goalDiff": 6,
-              "offense": -0.578,
-              "defense": 1.033,
-              "experimentalRating": 0.455,
+              "offense": 0.146,
+              "defense": 0.291,
+              "experimentalRating": 0.437,
               "experimentalRank": 3,
               "experimentalTier": "mid"
             },
             {
-              "name": "Lake Tahoe Grizzlies 14BB",
-              "rating": -0.113,
-              "rank": 5,
-              "tier": "mid",
-              "gamesPlayed": 3,
-              "wins": 1,
-              "losses": 1,
-              "ties": 1,
-              "points": 3,
-              "goalsFor": 14,
-              "goalsAgainst": 14,
-              "goalDiff": 0,
-              "offense": -0.495,
-              "defense": 0.145,
-              "experimentalRating": -0.35,
-              "experimentalRank": 5,
-              "experimentalTier": "mid"
-            },
-            {
               "name": "Fresno Jr. Monsters 14BB",
-              "rating": -0.355,
-              "rank": 6,
+              "rating": 0.106,
+              "rank": 4,
               "tier": "mid",
               "gamesPlayed": 2,
               "wins": 0,
@@ -15052,34 +15014,72 @@
               "goalsFor": 11,
               "goalsAgainst": 13,
               "goalDiff": -2,
-              "offense": 0.369,
-              "defense": -0.747,
-              "experimentalRating": -0.378,
+              "offense": -0.078,
+              "defense": -0.425,
+              "experimentalRating": -0.503,
               "experimentalRank": 6,
               "experimentalTier": "mid"
             },
             {
-              "name": "Santa Clara Blackhawks 14BB",
-              "rating": -0.734,
-              "rank": 7,
+              "name": "Oakland Bears 14BB",
+              "rating": 0.082,
+              "rank": 5,
               "tier": "mid",
               "gamesPlayed": 3,
+              "wins": 2,
+              "losses": 1,
+              "ties": 0,
+              "points": 4,
+              "goalsFor": 16,
+              "goalsAgainst": 10,
+              "goalDiff": 6,
+              "offense": -0.682,
+              "defense": 1.213,
+              "experimentalRating": 0.531,
+              "experimentalRank": 2,
+              "experimentalTier": "mid"
+            },
+            {
+              "name": "Lake Tahoe Grizzlies 14BB",
+              "rating": -0.19,
+              "rank": 6,
+              "tier": "mid",
+              "gamesPlayed": 3,
+              "wins": 1,
+              "losses": 1,
+              "ties": 1,
+              "points": 3,
+              "goalsFor": 14,
+              "goalsAgainst": 14,
+              "goalDiff": 0,
+              "offense": -0.519,
+              "defense": 0.187,
+              "experimentalRating": -0.332,
+              "experimentalRank": 5,
+              "experimentalTier": "mid"
+            },
+            {
+              "name": "Santa Clara Blackhawks 14BB",
+              "rating": -1.159,
+              "rank": 7,
+              "tier": "mid",
+              "gamesPlayed": 4,
               "wins": 0,
-              "losses": 3,
+              "losses": 4,
               "ties": 0,
               "points": 0,
-              "goalsFor": 9,
-              "goalsAgainst": 16,
-              "goalDiff": -7,
-              "offense": -0.822,
-              "defense": -0.302,
-              "experimentalRating": -1.124,
+              "goalsFor": 15,
+              "goalsAgainst": 26,
+              "goalDiff": -11,
+              "offense": -0.606,
+              "defense": -0.393,
+              "experimentalRating": -0.999,
               "experimentalRank": 7,
               "experimentalTier": "mid"
             },
             {
               "name": "Santa Rosa Flyers 14BB",
-              "rating": -4.742,
+              "rating": -4.997,
               "rank": 8,
               "tier": "low",
               "gamesPlayed": 2,
@@ -15090,9 +15090,9 @@
               "goalsFor": 7,
               "goalsAgainst": 21,
               "goalDiff": -14,
-              "offense": -0.789,
-              "defense": -2.013,
-              "experimentalRating": -2.802,
+              "offense": -0.795,
+              "defense": -1.947,
+              "experimentalRating": -2.742,
               "experimentalRank": 8,
               "experimentalTier": "low"
             }
@@ -15401,21 +15401,6 @@
         }
       },
       "games": [
-        {
-          "gameId": "60168",
-          "date": "12/06/26",
-          "day": "Sun",
-          "time": "12:15PM",
-          "rink": "Fremont",
-          "type": "Exhibition",
-          "away": "Tri-Valley Blue Devils 14BB",
-          "home": "Santa Clara Blackhawks 14BB",
-          "awayGoals": null,
-          "homeGoals": null,
-          "played": false,
-          "ageLabel": "14U",
-          "levelLabel": "BB"
-        },
         {
           "gameId": "58286",
           "date": "12/12/26",
@@ -16028,6 +16013,21 @@
           "awayGoals": null,
           "homeGoals": null,
           "played": false,
+          "ageLabel": "14U",
+          "levelLabel": "BB"
+        },
+        {
+          "gameId": "60168",
+          "date": "12/06/26",
+          "day": "Sun",
+          "time": "12:15PM",
+          "rink": "Fremont",
+          "type": "Exhibition",
+          "away": "Tri-Valley Blue Devils 14BB",
+          "home": "Santa Clara Blackhawks 14BB",
+          "awayGoals": 10,
+          "homeGoals": 6,
+          "played": true,
           "ageLabel": "14U",
           "levelLabel": "BB"
         },
@@ -16663,12 +16663,12 @@
         }
       ],
       "teamLinks": {
+        "San Mateo Black Stars 14BB": "https://stats.caha.timetoscore.com/display-schedule?team=436&season=33&league=3&stat_class=1",
         "Santa Rosa Flyers 14BB": "https://stats.caha.timetoscore.com/display-schedule?team=3696&season=33&league=3&stat_class=1",
         "Santa Clara Blackhawks 14BB": "https://stats.caha.timetoscore.com/display-schedule?team=72&season=33&league=3&stat_class=1",
         "Cupertino Cougars 14BB": "https://stats.caha.timetoscore.com/display-schedule?team=124&season=33&league=3&stat_class=1",
-        "San Mateo Black Stars 14BB": "https://stats.caha.timetoscore.com/display-schedule?team=436&season=33&league=3&stat_class=1",
-        "Oakland Bears 14BB": "https://stats.caha.timetoscore.com/display-schedule?team=671&season=33&league=3&stat_class=1",
-        "Lake Tahoe Grizzlies 14BB": "https://stats.caha.timetoscore.com/display-schedule?team=374&season=33&league=3&stat_class=1"
+        "Lake Tahoe Grizzlies 14BB": "https://stats.caha.timetoscore.com/display-schedule?team=374&season=33&league=3&stat_class=1",
+        "Oakland Bears 14BB": "https://stats.caha.timetoscore.com/display-schedule?team=671&season=33&league=3&stat_class=1"
       }
     },
     {
@@ -18127,10 +18127,10 @@
       ],
       "teamLinks": {
         "Santa Clara Blackhawks 10B": "https://stats.caha.timetoscore.com/display-schedule?team=78&season=33&league=3&stat_class=1",
-        "Cupertino Cougars 10B": "https://stats.caha.timetoscore.com/display-schedule?team=130&season=33&league=3&stat_class=1",
         "Capital Thunder 10B": "https://stats.caha.timetoscore.com/display-schedule?team=3094&season=33&league=3&stat_class=1",
-        "San Mateo Black Stars 10B-1": "https://stats.caha.timetoscore.com/display-schedule?team=2906&season=33&league=3&stat_class=1",
-        "San Francisco Sabercats 10B": "https://stats.caha.timetoscore.com/display-schedule?team=2897&season=33&league=3&stat_class=1"
+        "San Francisco Sabercats 10B": "https://stats.caha.timetoscore.com/display-schedule?team=2897&season=33&league=3&stat_class=1",
+        "Cupertino Cougars 10B": "https://stats.caha.timetoscore.com/display-schedule?team=130&season=33&league=3&stat_class=1",
+        "San Mateo Black Stars 10B-1": "https://stats.caha.timetoscore.com/display-schedule?team=2906&season=33&league=3&stat_class=1"
       }
     },
     {
@@ -19693,12 +19693,12 @@
         }
       ],
       "teamLinks": {
-        "Oakland Bears 10B": "https://stats.caha.timetoscore.com/display-schedule?team=86&season=33&league=3&stat_class=1",
+        "Lake Tahoe Grizzlies 10B": "https://stats.caha.timetoscore.com/display-schedule?team=4411&season=33&league=3&stat_class=1",
         "San Mateo Black Stars 10B-2": "https://stats.caha.timetoscore.com/display-schedule?team=2907&season=33&league=3&stat_class=1",
         "Santa Rosa Flyers 10B": "https://stats.caha.timetoscore.com/display-schedule?team=39&season=33&league=3&stat_class=1",
         "Vacaville Jets 10B": "https://stats.caha.timetoscore.com/display-schedule?team=28&season=33&league=3&stat_class=1",
         "Stockton Colts Girls 10B": "https://stats.caha.timetoscore.com/display-schedule?team=4269&season=33&league=3&stat_class=1",
-        "Lake Tahoe Grizzlies 10B": "https://stats.caha.timetoscore.com/display-schedule?team=4411&season=33&league=3&stat_class=1"
+        "Oakland Bears 10B": "https://stats.caha.timetoscore.com/display-schedule?team=86&season=33&league=3&stat_class=1"
       }
     }
   ],
@@ -19706,28 +19706,28 @@
     "10U": {
       "teams": {
         "San Jose Jr. Sharks 10A-1": {
-          "rating": 28.315,
-          "gamesPlayed": 12
-        },
-        "San Jose Jr. Sharks 10A-2": {
-          "rating": 22.866,
+          "rating": 28.17,
           "gamesPlayed": 12
         },
         "Cupertino Cougars 10A": {
-          "rating": 22.848,
+          "rating": 22.816,
           "gamesPlayed": 7
+        },
+        "San Jose Jr. Sharks 10A-2": {
+          "rating": 22.725,
+          "gamesPlayed": 12
         },
         "Tri-Valley Blue Devils 10A-2": {
-          "rating": 22.07,
-          "gamesPlayed": 7
+          "rating": 22.512,
+          "gamesPlayed": 8
         },
         "Tri-Valley Blue Devils 10A-1": {
-          "rating": 21.039,
+          "rating": 20.999,
           "gamesPlayed": 8
         },
         "San Mateo Black Stars 10A": {
-          "rating": 20.269,
-          "gamesPlayed": 12
+          "rating": 19.854,
+          "gamesPlayed": 13
         },
         "San Jose Jr. Sharks 10B-1": {
           "rating": 14.886,
@@ -19770,63 +19770,63 @@
           "gamesPlayed": 1
         },
         "Oakland Bears 10BB": {
-          "rating": 21.157,
+          "rating": 21.099,
           "gamesPlayed": 12
         },
         "Reno Ice 10BB": {
-          "rating": 20.232,
+          "rating": 20.477,
           "gamesPlayed": 8
         },
         "San Jose Jr. Sharks 10BB-2": {
-          "rating": 19.231,
-          "gamesPlayed": 10
+          "rating": 18.518,
+          "gamesPlayed": 11
         },
         "Anaheim Jr. Ducks 10BB-1": {
-          "rating": 18.41,
+          "rating": 18.388,
           "gamesPlayed": 4
         },
         "Santa Rosa Flyers 10BB": {
-          "rating": 17.376,
+          "rating": 17.417,
           "gamesPlayed": 8
         },
         "Vacaville Jets 10BB": {
-          "rating": 17.301,
+          "rating": 17.371,
           "gamesPlayed": 8
         },
         "Capital Thunder 10BB": {
-          "rating": 17.143,
+          "rating": 17.154,
           "gamesPlayed": 7
         },
         "San Jose Jr. Sharks 10BB-1": {
-          "rating": 16.205,
-          "gamesPlayed": 9
+          "rating": 16.833,
+          "gamesPlayed": 10
         },
         "Santa Clara Blackhawks 10BB": {
-          "rating": 16.092,
+          "rating": 15.992,
           "gamesPlayed": 7
         },
         "Tri-Valley Lady Blue Devils 10BB": {
-          "rating": 15.496,
+          "rating": 15.56,
           "gamesPlayed": 9
         },
         "Lake Tahoe Grizzlies 10BB": {
-          "rating": 15.303,
+          "rating": 15.464,
           "gamesPlayed": 8
         },
         "San Francisco Sabercats 10BB": {
-          "rating": 14.892,
+          "rating": 14.939,
           "gamesPlayed": 9
         },
         "Fresno Jr. Monsters 10BB": {
-          "rating": 14.442,
+          "rating": 14.513,
           "gamesPlayed": 9
         },
         "Stockton Colts 10BB": {
-          "rating": 13.004,
+          "rating": 13.052,
           "gamesPlayed": 9
         },
         "Bakersfield Jr. Condors 10BB": {
-          "rating": 12.655,
+          "rating": 12.642,
           "gamesPlayed": 3
         },
         "San Jose Jr. Sharks Girls 10B": {
@@ -19922,7 +19922,7 @@
           ]
         },
         "BB": {
-          "offset": 16.596,
+          "offset": 16.628,
           "evidenceCount": 4,
           "priorAnchor": {
             "source": "historical",
@@ -19935,7 +19935,7 @@
               "awayTeam": "Oakland Bears 10BB",
               "awayTier": "BB",
               "margin": -7,
-              "impliedGap": 7.008
+              "impliedGap": 7.098
             },
             {
               "homeTeam": "Bakersfield Jr. Condors 10BB",
@@ -19943,7 +19943,7 @@
               "awayTeam": "San Jose Jr. Sharks 10B-1",
               "awayTier": "B East",
               "margin": 1,
-              "impliedGap": 9.51
+              "impliedGap": 9.555
             },
             {
               "homeTeam": "San Jose Jr. Sharks 10BB-2",
@@ -19951,7 +19951,7 @@
               "awayTeam": "San Jose Jr. Sharks 10B-1",
               "awayTier": "B East",
               "margin": 7,
-              "impliedGap": 8.934
+              "impliedGap": 9.679
             },
             {
               "homeTeam": "San Jose Jr. Sharks 10B-1",
@@ -19959,12 +19959,12 @@
               "awayTeam": "San Jose Jr. Sharks 10BB-1",
               "awayTier": "BB",
               "margin": -5,
-              "impliedGap": 9.96
+              "impliedGap": 9.364
             }
           ]
         },
         "A": {
-          "offset": 22.901,
+          "offset": 22.846,
           "evidenceCount": 1,
           "priorAnchor": {
             "source": "historical",
@@ -19977,35 +19977,35 @@
               "awayTeam": "Tri-Valley Blue Devils 10A-2",
               "awayTier": "A",
               "margin": -6,
-              "impliedGap": 7.378
+              "impliedGap": 6.86
             }
           ]
         }
       },
       "experimentalTeams": {
         "Cupertino Cougars 10A": {
-          "rating": 22.9,
+          "rating": 22.812,
           "gamesPlayed": 7
         },
         "San Jose Jr. Sharks 10A-1": {
-          "rating": 27.087,
+          "rating": 26.883,
           "gamesPlayed": 12
         },
         "San Jose Jr. Sharks 10A-2": {
-          "rating": 22.252,
+          "rating": 22.055,
           "gamesPlayed": 12
         },
         "San Mateo Black Stars 10A": {
-          "rating": 19.631,
-          "gamesPlayed": 12
+          "rating": 19.132,
+          "gamesPlayed": 13
         },
         "Tri-Valley Blue Devils 10A-1": {
-          "rating": 20.615,
+          "rating": 20.547,
           "gamesPlayed": 8
         },
         "Tri-Valley Blue Devils 10A-2": {
-          "rating": 21.68,
-          "gamesPlayed": 7
+          "rating": 22.109,
+          "gamesPlayed": 8
         },
         "Capital Thunder 10B": {
           "rating": 10.805,
@@ -20048,63 +20048,63 @@
           "gamesPlayed": 1
         },
         "Anaheim Jr. Ducks 10BB-1": {
-          "rating": 17.044,
+          "rating": 17.048,
           "gamesPlayed": 4
         },
         "Bakersfield Jr. Condors 10BB": {
-          "rating": 12.717,
+          "rating": 12.737,
           "gamesPlayed": 3
         },
         "Capital Thunder 10BB": {
-          "rating": 16.717,
+          "rating": 16.638,
           "gamesPlayed": 7
         },
         "Fresno Jr. Monsters 10BB": {
-          "rating": 14.505,
+          "rating": 14.494,
           "gamesPlayed": 9
         },
         "Lake Tahoe Grizzlies 10BB": {
-          "rating": 15.11,
+          "rating": 15.207,
           "gamesPlayed": 8
         },
         "Oakland Bears 10BB": {
-          "rating": 19.215,
+          "rating": 19.153,
           "gamesPlayed": 12
         },
         "Reno Ice 10BB": {
-          "rating": 19.386,
+          "rating": 19.558,
           "gamesPlayed": 8
         },
         "San Francisco Sabercats 10BB": {
-          "rating": 14.712,
+          "rating": 14.741,
           "gamesPlayed": 9
         },
         "San Jose Jr. Sharks 10BB-1": {
-          "rating": 16.044,
-          "gamesPlayed": 9
-        },
-        "San Jose Jr. Sharks 10BB-2": {
-          "rating": 18.394,
+          "rating": 16.691,
           "gamesPlayed": 10
         },
+        "San Jose Jr. Sharks 10BB-2": {
+          "rating": 17.808,
+          "gamesPlayed": 11
+        },
         "Santa Clara Blackhawks 10BB": {
-          "rating": 15.659,
+          "rating": 15.486,
           "gamesPlayed": 7
         },
         "Santa Rosa Flyers 10BB": {
-          "rating": 16.428,
+          "rating": 16.416,
           "gamesPlayed": 8
         },
         "Stockton Colts 10BB": {
-          "rating": 13.242,
+          "rating": 13.207,
           "gamesPlayed": 9
         },
         "Tri-Valley Lady Blue Devils 10BB": {
-          "rating": 14.957,
+          "rating": 14.909,
           "gamesPlayed": 9
         },
         "Vacaville Jets 10BB": {
-          "rating": 16.833,
+          "rating": 16.805,
           "gamesPlayed": 8
         },
         "Fresno Jr. Monsters Girls 10B": {
@@ -20200,7 +20200,7 @@
           ]
         },
         "BB": {
-          "offset": 16.064,
+          "offset": 16.06,
           "evidenceCount": 4,
           "priorAnchor": {
             "source": "historical",
@@ -20213,7 +20213,7 @@
               "awayTeam": "Oakland Bears 10BB",
               "awayTier": "BB",
               "margin": -7,
-              "impliedGap": 7.181
+              "impliedGap": 7.239
             },
             {
               "homeTeam": "Bakersfield Jr. Condors 10BB",
@@ -20221,7 +20221,7 @@
               "awayTeam": "San Jose Jr. Sharks 10B-1",
               "awayTier": "B East",
               "margin": 1,
-              "impliedGap": 7.679
+              "impliedGap": 7.655
             },
             {
               "homeTeam": "San Jose Jr. Sharks 10BB-2",
@@ -20229,7 +20229,7 @@
               "awayTeam": "San Jose Jr. Sharks 10B-1",
               "awayTier": "B East",
               "margin": 7,
-              "impliedGap": 8.002
+              "impliedGap": 8.584
             },
             {
               "homeTeam": "San Jose Jr. Sharks 10B-1",
@@ -20237,12 +20237,12 @@
               "awayTeam": "San Jose Jr. Sharks 10BB-1",
               "awayTier": "BB",
               "margin": -5,
-              "impliedGap": 8.352
+              "impliedGap": 7.701
             }
           ]
         },
         "A": {
-          "offset": 22.361,
+          "offset": 22.256,
           "evidenceCount": 1,
           "priorAnchor": {
             "source": "historical",
@@ -20255,7 +20255,7 @@
               "awayTeam": "Tri-Valley Blue Devils 10A-2",
               "awayTier": "A",
               "margin": -6,
-              "impliedGap": 7.334
+              "impliedGap": 6.725
             }
           ]
         }
@@ -20264,96 +20264,96 @@
     "12U": {
       "teams": {
         "Santa Clara Blackhawks 12A": {
-          "rating": 14.291,
-          "gamesPlayed": 7
+          "rating": 14.358,
+          "gamesPlayed": 8
         },
         "Vacaville Jets 12A": {
-          "rating": 12.743,
+          "rating": 12.746,
           "gamesPlayed": 7
         },
         "San Jose Jr. Sharks 12A": {
-          "rating": 12.421,
+          "rating": 12.408,
           "gamesPlayed": 11
         },
         "Oakland Bears": {
-          "rating": 11.854,
+          "rating": 11.845,
           "gamesPlayed": 6
         },
         "Tri-Valley Lady Blue Devils 12AAA": {
-          "rating": 11.384,
+          "rating": 11.375,
           "gamesPlayed": 5
         },
         "Tri-Valley Blue Devils 12A": {
-          "rating": 10.886,
+          "rating": 10.892,
           "gamesPlayed": 7
         },
         "Cupertino Cougars 12A": {
-          "rating": 9.452,
+          "rating": 9.448,
           "gamesPlayed": 10
         },
         "Fresno Jr. Monsters 12A": {
-          "rating": 8.811,
+          "rating": 8.814,
           "gamesPlayed": 8
         },
         "Santa Rosa Flyers 12A": {
-          "rating": 7.517,
-          "gamesPlayed": 7
+          "rating": 7.465,
+          "gamesPlayed": 8
         },
         "Capital Thunder 12B": {
-          "rating": 4.113,
+          "rating": 3.852,
           "gamesPlayed": 7
         },
         "San Jose Jr. Sharks 12B": {
-          "rating": 2.796,
+          "rating": 2.694,
           "gamesPlayed": 11
         },
         "Vacaville Jets 12B": {
-          "rating": 1.094,
+          "rating": 1.091,
           "gamesPlayed": 7
         },
         "Oakland Bears 12B": {
-          "rating": 0.859,
+          "rating": 0.732,
           "gamesPlayed": 14
         },
         "San Diego Saints 12B": {
-          "rating": 0.575,
-          "gamesPlayed": 5
-        },
-        "San Francisco Sabercats 12B": {
-          "rating": -4.479,
+          "rating": 0.328,
           "gamesPlayed": 5
         },
         "Santa Rosa Flyers 12B": {
-          "rating": -4.958,
-          "gamesPlayed": 5
-        },
-        "San Jose Jr. Sharks 12AA-1": {
-          "rating": 21.242,
-          "gamesPlayed": 5
-        },
-        "Tri-Valley Blue Devils 12AA-1": {
-          "rating": 21.171,
+          "rating": -3.875,
           "gamesPlayed": 6
         },
+        "San Francisco Sabercats 12B": {
+          "rating": -4.822,
+          "gamesPlayed": 6
+        },
+        "Tri-Valley Blue Devils 12AA-1": {
+          "rating": 21.358,
+          "gamesPlayed": 6
+        },
+        "San Jose Jr. Sharks 12AA-1": {
+          "rating": 21.326,
+          "gamesPlayed": 5
+        },
         "San Jose Jr. Sharks 12AA-3": {
-          "rating": 21.023,
-          "gamesPlayed": 7
+          "rating": 20.366,
+          "gamesPlayed": 8
         },
         "Tri-Valley Blue Devils 12AA-2": {
-          "rating": 17.031,
+          "rating": 16.989,
           "gamesPlayed": 9
         },
         "Cupertino Cougars 12AA": {
-          "rating": 16.723,
+          "rating": 16.805,
           "gamesPlayed": 9
         },
         "Reno Ice 12AA": {
-          "rating": 16.717,
+          "rating": 16.645,
           "gamesPlayed": 7
         },
         "San Jose Jr. Sharks 12AA-2": {
-          "rating": 14.936,
-          "gamesPlayed": 9
+          "rating": 15.479,
+          "gamesPlayed": 10
         },
         "Oakland Bears 12BB": {
           "rating": 9.516,
@@ -20409,7 +20409,7 @@
           "bridgeGames": []
         },
         "A": {
-          "offset": 11.04,
+          "offset": 11.039,
           "evidenceCount": 1,
           "priorAnchor": {
             "source": "historical",
@@ -20422,12 +20422,12 @@
               "awayTeam": "Fresno Jr. Monsters 12A",
               "awayTier": "A",
               "margin": 4,
-              "impliedGap": 1.887
+              "impliedGap": 1.883
             }
           ]
         },
         "AA": {
-          "offset": 18.406,
+          "offset": 18.424,
           "evidenceCount": 2,
           "priorAnchor": {
             "source": "default",
@@ -20440,7 +20440,7 @@
               "awayTeam": "Tri-Valley Blue Devils 12AA-2",
               "awayTier": "AA",
               "margin": -1,
-              "impliedGap": 5.626
+              "impliedGap": 5.754
             },
             {
               "homeTeam": "Santa Clara Blackhawks 12A",
@@ -20448,7 +20448,7 @@
               "awayTeam": "Cupertino Cougars 12AA",
               "awayTier": "AA",
               "margin": -6,
-              "impliedGap": 10.934
+              "impliedGap": 10.938
             }
           ]
         }
@@ -20459,11 +20459,11 @@
           "gamesPlayed": 10
         },
         "Fresno Jr. Monsters 12A": {
-          "rating": 9.193,
+          "rating": 9.192,
           "gamesPlayed": 8
         },
         "Oakland Bears": {
-          "rating": 11.813,
+          "rating": 11.812,
           "gamesPlayed": 6
         },
         "San Jose Jr. Sharks 12A": {
@@ -20471,12 +20471,12 @@
           "gamesPlayed": 11
         },
         "Santa Clara Blackhawks 12A": {
-          "rating": 13.274,
-          "gamesPlayed": 7
+          "rating": 13.277,
+          "gamesPlayed": 8
         },
         "Santa Rosa Flyers 12A": {
-          "rating": 7.297,
-          "gamesPlayed": 7
+          "rating": 7.295,
+          "gamesPlayed": 8
         },
         "Tri-Valley Blue Devils 12A": {
           "rating": 10.547,
@@ -20487,63 +20487,63 @@
           "gamesPlayed": 5
         },
         "Vacaville Jets 12A": {
-          "rating": 12.28,
+          "rating": 12.279,
           "gamesPlayed": 7
         },
         "Capital Thunder 12B": {
-          "rating": 3.813,
+          "rating": 3.763,
           "gamesPlayed": 7
         },
         "Oakland Bears 12B": {
-          "rating": 0.966,
+          "rating": 0.963,
           "gamesPlayed": 14
         },
         "San Diego Saints 12B": {
-          "rating": 0.441,
+          "rating": 0.436,
           "gamesPlayed": 5
         },
         "San Francisco Sabercats 12B": {
-          "rating": -4.265,
-          "gamesPlayed": 5
+          "rating": -4.699,
+          "gamesPlayed": 6
         },
         "San Jose Jr. Sharks 12B": {
-          "rating": 2.698,
+          "rating": 2.689,
           "gamesPlayed": 11
         },
         "Santa Rosa Flyers 12B": {
-          "rating": -4.849,
-          "gamesPlayed": 5
+          "rating": -4.396,
+          "gamesPlayed": 6
         },
         "Vacaville Jets 12B": {
-          "rating": 1.194,
+          "rating": 1.245,
           "gamesPlayed": 7
         },
         "Cupertino Cougars 12AA": {
-          "rating": 16.236,
+          "rating": 16.278,
           "gamesPlayed": 9
         },
         "Reno Ice 12AA": {
-          "rating": 15.985,
+          "rating": 15.939,
           "gamesPlayed": 7
         },
         "San Jose Jr. Sharks 12AA-1": {
-          "rating": 20.994,
+          "rating": 21.057,
           "gamesPlayed": 5
         },
         "San Jose Jr. Sharks 12AA-2": {
-          "rating": 14.714,
-          "gamesPlayed": 9
+          "rating": 15.11,
+          "gamesPlayed": 10
         },
         "San Jose Jr. Sharks 12AA-3": {
-          "rating": 20.116,
-          "gamesPlayed": 7
+          "rating": 19.584,
+          "gamesPlayed": 8
         },
         "Tri-Valley Blue Devils 12AA-1": {
-          "rating": 20.653,
+          "rating": 20.799,
           "gamesPlayed": 6
         },
         "Tri-Valley Blue Devils 12AA-2": {
-          "rating": 16.807,
+          "rating": 16.756,
           "gamesPlayed": 9
         },
         "Delta Knights 12AA": {
@@ -20613,12 +20613,12 @@
               "awayTeam": "Fresno Jr. Monsters 12A",
               "awayTier": "A",
               "margin": 4,
-              "impliedGap": 0.617
+              "impliedGap": 0.618
             }
           ]
         },
         "AA": {
-          "offset": 17.929,
+          "offset": 17.932,
           "evidenceCount": 2,
           "priorAnchor": {
             "source": "default",
@@ -20631,7 +20631,7 @@
               "awayTeam": "Tri-Valley Blue Devils 12AA-2",
               "awayTier": "AA",
               "margin": -1,
-              "impliedGap": 4.568
+              "impliedGap": 4.625
             },
             {
               "homeTeam": "Santa Clara Blackhawks 12A",
@@ -20639,7 +20639,7 @@
               "awayTeam": "Cupertino Cougars 12AA",
               "awayTier": "AA",
               "margin": -6,
-              "impliedGap": 10.139
+              "impliedGap": 10.103
             }
           ]
         }
@@ -20648,83 +20648,83 @@
     "14U": {
       "teams": {
         "San Jose Jr. Sharks 14A-1": {
-          "rating": 8.9,
+          "rating": 8.886,
           "gamesPlayed": 12
         },
         "Stockton Colts 14A": {
-          "rating": 7.901,
+          "rating": 7.9,
           "gamesPlayed": 7
         },
         "Reno Ice 14A": {
-          "rating": 7.074,
+          "rating": 7.064,
           "gamesPlayed": 10
         },
         "North Bay Falcons": {
-          "rating": 6.92,
+          "rating": 6.872,
           "gamesPlayed": 6
         },
         "Santa Rosa Flyers 14A": {
-          "rating": 6.422,
+          "rating": 6.437,
           "gamesPlayed": 9
         },
         "Tri-Valley Blue Devils 14A": {
-          "rating": 6.22,
+          "rating": 6.23,
           "gamesPlayed": 7
         },
         "Capital Thunder 14A": {
-          "rating": 6.056,
+          "rating": 6.086,
           "gamesPlayed": 9
         },
         "Oakland Bears 14A": {
-          "rating": 5.796,
-          "gamesPlayed": 8
+          "rating": 5.721,
+          "gamesPlayed": 9
         },
         "San Jose Jr. Sharks 14A-2": {
-          "rating": 5.723,
-          "gamesPlayed": 14
+          "rating": 5.63,
+          "gamesPlayed": 15
         },
         "San Francisco Sabercats 14A": {
-          "rating": 3.85,
-          "gamesPlayed": 8
+          "rating": 3.921,
+          "gamesPlayed": 9
         },
         "Vacaville Jets 14A": {
-          "rating": 2.129,
-          "gamesPlayed": 8
+          "rating": 2.243,
+          "gamesPlayed": 9
         },
         "Rogue Valley Reign 14U": {
-          "rating": 4.61,
+          "rating": 4.587,
           "gamesPlayed": 5
         },
         "Tri-Valley Blue Devils 14BB": {
-          "rating": 2.412,
-          "gamesPlayed": 7
+          "rating": 2.523,
+          "gamesPlayed": 8
         },
         "Cupertino Cougars 14BB": {
-          "rating": 2.213,
+          "rating": 2.201,
           "gamesPlayed": 11
         },
         "Fresno Jr. Monsters 14BB": {
-          "rating": -0.417,
+          "rating": -0.412,
           "gamesPlayed": 7
         },
         "San Mateo Black Stars 14BB": {
-          "rating": -0.752,
+          "rating": -0.768,
           "gamesPlayed": 11
         },
         "Santa Clara Blackhawks 14BB": {
-          "rating": -0.766,
-          "gamesPlayed": 11
+          "rating": -0.834,
+          "gamesPlayed": 12
         },
         "Oakland Bears 14BB": {
-          "rating": -0.922,
+          "rating": -0.926,
           "gamesPlayed": 13
         },
         "Lake Tahoe Grizzlies 14BB": {
-          "rating": -0.974,
+          "rating": -0.96,
           "gamesPlayed": 10
         },
         "Santa Rosa Flyers 14BB": {
-          "rating": -5.403,
+          "rating": -5.411,
           "gamesPlayed": 9
         }
       },
@@ -20747,84 +20747,84 @@
       },
       "experimentalTeams": {
         "Capital Thunder 14A": {
-          "rating": 6.294,
+          "rating": 6.328,
           "gamesPlayed": 9
         },
         "North Bay Falcons": {
-          "rating": 6.787,
+          "rating": 6.741,
           "gamesPlayed": 6
         },
         "Oakland Bears 14A": {
-          "rating": 5.355,
-          "gamesPlayed": 8
+          "rating": 5.26,
+          "gamesPlayed": 9
         },
         "Reno Ice 14A": {
-          "rating": 7.008,
+          "rating": 6.989,
           "gamesPlayed": 10
         },
         "San Francisco Sabercats 14A": {
-          "rating": 4.301,
-          "gamesPlayed": 8
+          "rating": 4.39,
+          "gamesPlayed": 9
         },
         "San Jose Jr. Sharks 14A-1": {
-          "rating": 8.665,
+          "rating": 8.651,
           "gamesPlayed": 12
         },
         "San Jose Jr. Sharks 14A-2": {
-          "rating": 5.622,
-          "gamesPlayed": 14
+          "rating": 5.542,
+          "gamesPlayed": 15
         },
         "Santa Rosa Flyers 14A": {
-          "rating": 6.486,
+          "rating": 6.488,
           "gamesPlayed": 9
         },
         "Stockton Colts 14A": {
-          "rating": 7.862,
+          "rating": 7.861,
           "gamesPlayed": 7
         },
         "Tri-Valley Blue Devils 14A": {
-          "rating": 6.287,
+          "rating": 6.295,
           "gamesPlayed": 7
         },
         "Vacaville Jets 14A": {
-          "rating": 2.323,
-          "gamesPlayed": 8
+          "rating": 2.444,
+          "gamesPlayed": 9
         },
         "Cupertino Cougars 14BB": {
-          "rating": 1.757,
+          "rating": 1.776,
           "gamesPlayed": 11
         },
         "Fresno Jr. Monsters 14BB": {
-          "rating": -0.281,
+          "rating": -0.294,
           "gamesPlayed": 7
         },
         "Lake Tahoe Grizzlies 14BB": {
-          "rating": -0.901,
+          "rating": -0.931,
           "gamesPlayed": 10
         },
         "Oakland Bears 14BB": {
-          "rating": -0.995,
+          "rating": -0.992,
           "gamesPlayed": 13
         },
         "Rogue Valley Reign 14U": {
-          "rating": 4.199,
+          "rating": 4.24,
           "gamesPlayed": 5
         },
         "San Mateo Black Stars 14BB": {
-          "rating": -0.793,
+          "rating": -0.761,
           "gamesPlayed": 11
         },
         "Santa Clara Blackhawks 14BB": {
-          "rating": -0.889,
-          "gamesPlayed": 11
+          "rating": -0.751,
+          "gamesPlayed": 12
         },
         "Santa Rosa Flyers 14BB": {
-          "rating": -4.009,
+          "rating": -3.989,
           "gamesPlayed": 9
         },
         "Tri-Valley Blue Devils 14BB": {
-          "rating": 1.914,
-          "gamesPlayed": 7
+          "rating": 1.702,
+          "gamesPlayed": 8
         }
       },
       "experimentalTierOffsets": {
