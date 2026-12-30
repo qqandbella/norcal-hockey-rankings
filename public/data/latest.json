@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-30T05:43:50+00:00",
+  "scraped_at": "2026-12-30T20:37:42+00:00",
   "source": "https://www.norcalyouthhockey.org/load-tts-schedule.php",
   "divisions": [
     {
@@ -124,7 +124,12 @@
               "experimentalTier": "low"
             }
           ],
-          "unratedTeams": []
+          "unratedTeams": [
+            "10A Seed 1",
+            "10A Seed 2",
+            "10A Seed 3",
+            "10A Seed 4"
+          ]
         },
         "Championship": {
           "teams": [
@@ -467,7 +472,12 @@
               "experimentalTier": "low"
             }
           ],
-          "unratedTeams": []
+          "unratedTeams": [
+            "10A Seed 1",
+            "10A Seed 2",
+            "10A Seed 3",
+            "10A Seed 4"
+          ]
         },
         "Semi Final": {
           "teams": [
@@ -823,6 +833,96 @@
           "type": "Regular",
           "away": "Cupertino Cougars 10A",
           "home": "Tri-Valley Blue Devils 10A-2",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "10U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "65700",
+          "date": "03/12/27",
+          "day": "Fri",
+          "time": "2:00PM",
+          "rink": "San Jose Grey",
+          "type": "Round Robin",
+          "away": "10A Seed 4",
+          "home": "10A Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "10U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "65701",
+          "date": "03/12/27",
+          "day": "Fri",
+          "time": "2:00PM",
+          "rink": "San Jose Tech CU",
+          "type": "Round Robin",
+          "away": "10A Seed 3",
+          "home": "10A Seed 2",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "10U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "65726",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "8:45AM",
+          "rink": "San Jose Grey",
+          "type": "Round Robin",
+          "away": "10A Seed 3",
+          "home": "10A Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "10U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "65727",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "8:45AM",
+          "rink": "San Jose Black",
+          "type": "Round Robin",
+          "away": "10A Seed 4",
+          "home": "10A Seed 2",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "10U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "65744",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "3:45PM",
+          "rink": "San Jose Sharks",
+          "type": "Round Robin",
+          "away": "10A Seed 2",
+          "home": "10A Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "10U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "65746",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "4:00PM",
+          "rink": "San Jose Orange",
+          "type": "Round Robin",
+          "away": "10A Seed 4",
+          "home": "10A Seed 3",
           "awayGoals": null,
           "homeGoals": null,
           "played": false,
@@ -2017,7 +2117,12 @@
               "experimentalTier": "low"
             }
           ],
-          "unratedTeams": []
+          "unratedTeams": [
+            "12A Seed 1",
+            "12A Seed 2",
+            "12A Seed 3",
+            "12A Seed 4"
+          ]
         },
         "Championship": {
           "teams": [
@@ -2417,7 +2522,12 @@
               "experimentalTier": "low"
             }
           ],
-          "unratedTeams": []
+          "unratedTeams": [
+            "12A Seed 1",
+            "12A Seed 2",
+            "12A Seed 3",
+            "12A Seed 4"
+          ]
         },
         "Semi Final": {
           "teams": [
@@ -2833,6 +2943,96 @@
           "type": "Regular",
           "away": "Tri-Valley Blue Devils 12A",
           "home": "Cupertino Cougars 12A",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "12U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "65705",
+          "date": "03/12/27",
+          "day": "Fri",
+          "time": "3:45PM",
+          "rink": "San Jose Grey",
+          "type": "Round Robin",
+          "away": "12A Seed 4",
+          "home": "12A Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "12U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "65707",
+          "date": "03/12/27",
+          "day": "Fri",
+          "time": "5:00PM",
+          "rink": "San Jose Tech CU",
+          "type": "Round Robin",
+          "away": "12A Seed 3",
+          "home": "12A Seed 2",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "12U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "65732",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "12:15PM",
+          "rink": "San Jose Sharks",
+          "type": "Round Robin",
+          "away": "12A Seed 3",
+          "home": "12A Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "12U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "65734",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "12:30PM",
+          "rink": "San Jose Orange",
+          "type": "Round Robin",
+          "away": "12A Seed 4",
+          "home": "12A Seed 2",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "12U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "65754",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "6:45PM",
+          "rink": "San Jose Black",
+          "type": "Round Robin",
+          "away": "12A Seed 2",
+          "home": "12A Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "12U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "65755",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "7:15PM",
+          "rink": "San Jose Grey",
+          "type": "Round Robin",
+          "away": "12A Seed 4",
+          "home": "12A Seed 3",
           "awayGoals": null,
           "homeGoals": null,
           "played": false,
@@ -3456,10 +3656,10 @@
         }
       ],
       "teamLinks": {
-        "Vacaville Jets 12A": "https://stats.caha.timetoscore.com/display-schedule?team=27&season=33&league=3&stat_class=1",
-        "Cupertino Cougars 12A": "https://stats.caha.timetoscore.com/display-schedule?team=125&season=33&league=3&stat_class=1",
         "Santa Clara Blackhawks 12A": "https://stats.caha.timetoscore.com/display-schedule?team=75&season=33&league=3&stat_class=1",
-        "Santa Rosa Flyers 12A": "https://stats.caha.timetoscore.com/display-schedule?team=38&season=33&league=3&stat_class=1"
+        "Cupertino Cougars 12A": "https://stats.caha.timetoscore.com/display-schedule?team=125&season=33&league=3&stat_class=1",
+        "Santa Rosa Flyers 12A": "https://stats.caha.timetoscore.com/display-schedule?team=38&season=33&league=3&stat_class=1",
+        "Vacaville Jets 12A": "https://stats.caha.timetoscore.com/display-schedule?team=27&season=33&league=3&stat_class=1"
       }
     },
     {
@@ -3603,7 +3803,12 @@
               "experimentalTier": "low"
             }
           ],
-          "unratedTeams": []
+          "unratedTeams": [
+            "12B Seed 1",
+            "12B Seed 2",
+            "12B Seed 3",
+            "12B Seed 4"
+          ]
         },
         "Championship": {
           "teams": [
@@ -3929,7 +4134,12 @@
               "experimentalTier": "low"
             }
           ],
-          "unratedTeams": []
+          "unratedTeams": [
+            "12B Seed 1",
+            "12B Seed 2",
+            "12B Seed 3",
+            "12B Seed 4"
+          ]
         },
         "Semi Final": {
           "teams": [
@@ -4315,6 +4525,96 @@
           "type": "Regular",
           "away": "Capital Thunder 12B",
           "home": "Santa Rosa Flyers 12B",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "12U",
+          "levelLabel": "B"
+        },
+        {
+          "gameId": "65708",
+          "date": "03/12/27",
+          "day": "Fri",
+          "time": "5:15PM",
+          "rink": "San Jose Sharks",
+          "type": "Round Robin",
+          "away": "12B Seed 4",
+          "home": "12B Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "12U",
+          "levelLabel": "B"
+        },
+        {
+          "gameId": "65711",
+          "date": "03/12/27",
+          "day": "Fri",
+          "time": "5:30PM",
+          "rink": "San Jose Orange",
+          "type": "Round Robin",
+          "away": "12B Seed 3",
+          "home": "12B Seed 2",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "12U",
+          "levelLabel": "B"
+        },
+        {
+          "gameId": "65728",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "9:00AM",
+          "rink": "San Jose Orange",
+          "type": "Round Robin",
+          "away": "12B Seed 3",
+          "home": "12B Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "12U",
+          "levelLabel": "B"
+        },
+        {
+          "gameId": "65730",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "10:45AM",
+          "rink": "San Jose Orange",
+          "type": "Round Robin",
+          "away": "12B Seed 4",
+          "home": "12B Seed 2",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "12U",
+          "levelLabel": "B"
+        },
+        {
+          "gameId": "65748",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "5:00PM",
+          "rink": "San Jose Black",
+          "type": "Round Robin",
+          "away": "12B Seed 2",
+          "home": "12B Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "12U",
+          "levelLabel": "B"
+        },
+        {
+          "gameId": "65749",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "5:30PM",
+          "rink": "San Jose Grey",
+          "type": "Round Robin",
+          "away": "12B Seed 4",
+          "home": "12B Seed 3",
           "awayGoals": null,
           "homeGoals": null,
           "played": false,
@@ -4990,7 +5290,12 @@
               "experimentalTier": "low"
             }
           ],
-          "unratedTeams": []
+          "unratedTeams": [
+            "12AA Seed 1",
+            "12AA Seed 2",
+            "12AA Seed 3",
+            "12AA Seed 4"
+          ]
         },
         "Exhibition": {
           "teams": [
@@ -5329,6 +5634,15 @@
             }
           ],
           "unratedTeams": []
+        },
+        "Round Robin": {
+          "teams": [],
+          "unratedTeams": [
+            "12AA Seed 1",
+            "12AA Seed 2",
+            "12AA Seed 3",
+            "12AA Seed 4"
+          ]
         }
       },
       "games": [
@@ -5731,6 +6045,96 @@
           "type": "Regular",
           "away": "San Jose Jr. Sharks 12AA-3",
           "home": "San Jose Jr. Sharks 12AA-1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "12U",
+          "levelLabel": "AA"
+        },
+        {
+          "gameId": "65696",
+          "date": "03/12/27",
+          "day": "Fri",
+          "time": "12:15PM",
+          "rink": "San Jose Grey",
+          "type": "Round Robin",
+          "away": "12AA Seed 4",
+          "home": "12AA Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "12U",
+          "levelLabel": "AA"
+        },
+        {
+          "gameId": "65697",
+          "date": "03/12/27",
+          "day": "Fri",
+          "time": "12:15PM",
+          "rink": "San Jose Tech CU",
+          "type": "Round Robin",
+          "away": "12AA Seed 3",
+          "home": "12AA Seed 2",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "12U",
+          "levelLabel": "AA"
+        },
+        {
+          "gameId": "65715",
+          "date": "03/12/27",
+          "day": "Fri",
+          "time": "7:15PM",
+          "rink": "San Jose Grey",
+          "type": "Round Robin",
+          "away": "12AA Seed 3",
+          "home": "12AA Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "12U",
+          "levelLabel": "AA"
+        },
+        {
+          "gameId": "65717",
+          "date": "03/12/27",
+          "day": "Fri",
+          "time": "8:30PM",
+          "rink": "San Jose Tech CU",
+          "type": "Round Robin",
+          "away": "12AA Seed 4",
+          "home": "12AA Seed 2",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "12U",
+          "levelLabel": "AA"
+        },
+        {
+          "gameId": "65747",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "5:00PM",
+          "rink": "San Jose White",
+          "type": "Round Robin",
+          "away": "12AA Seed 2",
+          "home": "12AA Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "12U",
+          "levelLabel": "AA"
+        },
+        {
+          "gameId": "65750",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "5:30PM",
+          "rink": "San Jose Sharks",
+          "type": "Round Robin",
+          "away": "12AA Seed 4",
+          "home": "12AA Seed 3",
           "awayGoals": null,
           "homeGoals": null,
           "played": false,
@@ -6264,8 +6668,8 @@
         }
       ],
       "teamLinks": {
-        "Cupertino Cougars 12AA": "https://stats.caha.timetoscore.com/display-schedule?team=371&season=33&league=3&stat_class=1",
         "Reno Ice 12AA": "https://stats.caha.timetoscore.com/display-schedule?team=3658&season=33&league=3&stat_class=1",
+        "Cupertino Cougars 12AA": "https://stats.caha.timetoscore.com/display-schedule?team=371&season=33&league=3&stat_class=1",
         "Santa Clara Blackhawks 12A": "https://stats.caha.timetoscore.com/display-schedule?team=75&season=33&league=3&stat_class=1"
       }
     },
@@ -6486,7 +6890,12 @@
               "experimentalTier": "low"
             }
           ],
-          "unratedTeams": []
+          "unratedTeams": [
+            "14A Seed 1",
+            "14A Seed 2",
+            "14A Seed 3",
+            "14A Seed 4"
+          ]
         },
         "Championship": {
           "teams": [
@@ -6933,7 +7342,12 @@
               "experimentalTier": "low"
             }
           ],
-          "unratedTeams": []
+          "unratedTeams": [
+            "14A Seed 1",
+            "14A Seed 2",
+            "14A Seed 3",
+            "14A Seed 4"
+          ]
         },
         "Semi Final": {
           "teams": [
@@ -7589,6 +8003,96 @@
           "type": "Regular",
           "away": "Capital Thunder 14A",
           "home": "Santa Rosa Flyers 14A",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "14U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "65718",
+          "date": "03/12/27",
+          "day": "Fri",
+          "time": "8:45PM",
+          "rink": "San Jose Sharks",
+          "type": "Round Robin",
+          "away": "14A Seed 4",
+          "home": "14A Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "14U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "65719",
+          "date": "03/12/27",
+          "day": "Fri",
+          "time": "8:45PM",
+          "rink": "San Jose Black",
+          "type": "Round Robin",
+          "away": "14A Seed 3",
+          "home": "14A Seed 2",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "14U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "65738",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "2:00PM",
+          "rink": "San Jose Sharks",
+          "type": "Round Robin",
+          "away": "14A Seed 3",
+          "home": "14A Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "14U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "65740",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "2:15PM",
+          "rink": "San Jose Orange",
+          "type": "Round Robin",
+          "away": "14A Seed 4",
+          "home": "14A Seed 2",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "14U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "65758",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "8:30PM",
+          "rink": "San Jose White",
+          "type": "Round Robin",
+          "away": "14A Seed 2",
+          "home": "14A Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "14U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "65759",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "8:30PM",
+          "rink": "San Jose Black",
+          "type": "Round Robin",
+          "away": "14A Seed 4",
+          "home": "14A Seed 3",
           "awayGoals": null,
           "homeGoals": null,
           "played": false,
@@ -8543,12 +9047,12 @@
       ],
       "teamLinks": {
         "San Francisco Sabercats 14A": "https://stats.caha.timetoscore.com/display-schedule?team=545&season=33&league=3&stat_class=1",
-        "Oakland Bears 14A": "https://stats.caha.timetoscore.com/display-schedule?team=84&season=33&league=3&stat_class=1",
         "Stockton Colts 14A": "https://stats.caha.timetoscore.com/display-schedule?team=33&season=33&league=3&stat_class=1",
+        "Santa Rosa Flyers 14A": "https://stats.caha.timetoscore.com/display-schedule?team=37&season=33&league=3&stat_class=1",
         "Capital Thunder 14A": "https://stats.caha.timetoscore.com/display-schedule?team=132&season=33&league=3&stat_class=1",
         "Reno Ice 14A": "https://stats.caha.timetoscore.com/display-schedule?team=3659&season=33&league=3&stat_class=1",
-        "Santa Rosa Flyers 14A": "https://stats.caha.timetoscore.com/display-schedule?team=37&season=33&league=3&stat_class=1",
-        "Vacaville Jets 14A": "https://stats.caha.timetoscore.com/display-schedule?team=320&season=33&league=3&stat_class=1"
+        "Vacaville Jets 14A": "https://stats.caha.timetoscore.com/display-schedule?team=320&season=33&league=3&stat_class=1",
+        "Oakland Bears 14A": "https://stats.caha.timetoscore.com/display-schedule?team=84&season=33&league=3&stat_class=1"
       }
     },
     {
@@ -8750,6 +9254,10 @@
             }
           ],
           "unratedTeams": [
+            "16A Seed 1",
+            "16A Seed 2",
+            "16A Seed 3",
+            "16A Seed 4",
             "Sonoma County Flyers JVA"
           ]
         },
@@ -9116,7 +9624,12 @@
               "experimentalTier": "mid"
             }
           ],
-          "unratedTeams": []
+          "unratedTeams": [
+            "16A Seed 1",
+            "16A Seed 2",
+            "16A Seed 3",
+            "16A Seed 4"
+          ]
         }
       },
       "games": [
@@ -9564,6 +10077,96 @@
           "type": "Regular",
           "away": "San Jose Jr. Sharks 16A-2",
           "home": "San Jose Jr. Sharks 16A-1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "16U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "65698",
+          "date": "03/12/27",
+          "day": "Fri",
+          "time": "1:45PM",
+          "rink": "San Jose Sharks",
+          "type": "Round Robin",
+          "away": "16A Seed 4",
+          "home": "16A Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "16U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "65702",
+          "date": "03/12/27",
+          "day": "Fri",
+          "time": "2:00PM",
+          "rink": "San Jose Orange",
+          "type": "Round Robin",
+          "away": "16A Seed 3",
+          "home": "16A Seed 2",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "16U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "65720",
+          "date": "03/12/27",
+          "day": "Fri",
+          "time": "9:00PM",
+          "rink": "San Jose Grey",
+          "type": "Round Robin",
+          "away": "16A Seed 3",
+          "home": "16A Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "16U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "65721",
+          "date": "03/12/27",
+          "day": "Fri",
+          "time": "9:00PM",
+          "rink": "San Jose Orange",
+          "type": "Round Robin",
+          "away": "16A Seed 4",
+          "home": "16A Seed 2",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "16U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "65745",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "3:45PM",
+          "rink": "Fremont",
+          "type": "Round Robin",
+          "away": "16A Seed 2",
+          "home": "16A Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "16U",
+          "levelLabel": "A"
+        },
+        {
+          "gameId": "65751",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "5:30PM",
+          "rink": "Fremont",
+          "type": "Round Robin",
+          "away": "16A Seed 4",
+          "home": "16A Seed 3",
           "awayGoals": null,
           "homeGoals": null,
           "played": false,
@@ -10232,11 +10835,11 @@
         }
       ],
       "teamLinks": {
-        "Cupertino Cougars 16A": "https://stats.caha.timetoscore.com/display-schedule?team=122&season=33&league=3&stat_class=1",
         "Santa Clara Blackhawks 16A": "https://stats.caha.timetoscore.com/display-schedule?team=71&season=33&league=3&stat_class=1",
+        "Cupertino Cougars 16A": "https://stats.caha.timetoscore.com/display-schedule?team=122&season=33&league=3&stat_class=1",
         "Vacaville Jets 16A": "https://stats.caha.timetoscore.com/display-schedule?team=3660&season=33&league=3&stat_class=1",
-        "San Francisco Sabercats 16A": "https://stats.caha.timetoscore.com/display-schedule?team=3103&season=33&league=3&stat_class=1",
-        "Reno Ice 16A": "https://stats.caha.timetoscore.com/display-schedule?team=4560&season=33&league=3&stat_class=1"
+        "Reno Ice 16A": "https://stats.caha.timetoscore.com/display-schedule?team=4560&season=33&league=3&stat_class=1",
+        "San Francisco Sabercats 16A": "https://stats.caha.timetoscore.com/display-schedule?team=3103&season=33&league=3&stat_class=1"
       }
     },
     {
@@ -10437,7 +11040,12 @@
               "experimentalTier": "low"
             }
           ],
-          "unratedTeams": []
+          "unratedTeams": [
+            "12BB Seed 1",
+            "12BB Seed 2",
+            "12BB Seed 3",
+            "12BB Seed 4"
+          ]
         },
         "Exhibition": {
           "teams": [
@@ -10814,6 +11422,15 @@
             }
           ],
           "unratedTeams": []
+        },
+        "Round Robin": {
+          "teams": [],
+          "unratedTeams": [
+            "12BB Seed 1",
+            "12BB Seed 2",
+            "12BB Seed 3",
+            "12BB Seed 4"
+          ]
         }
       },
       "games": [
@@ -11291,6 +11908,96 @@
           "type": "Regular",
           "away": "San Francisco Sabercats 12BB",
           "home": "Stockton Colts 12BB",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "12U",
+          "levelLabel": "BB"
+        },
+        {
+          "gameId": "65710",
+          "date": "03/12/27",
+          "day": "Fri",
+          "time": "5:30PM",
+          "rink": "San Jose Grey",
+          "type": "Round Robin",
+          "away": "12BB Seed 4",
+          "home": "12BB Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "12U",
+          "levelLabel": "BB"
+        },
+        {
+          "gameId": "65712",
+          "date": "03/12/27",
+          "day": "Fri",
+          "time": "6:45PM",
+          "rink": "San Jose Tech CU",
+          "type": "Round Robin",
+          "away": "12BB Seed 3",
+          "home": "12BB Seed 2",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "12U",
+          "levelLabel": "BB"
+        },
+        {
+          "gameId": "65729",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "10:30AM",
+          "rink": "San Jose Grey",
+          "type": "Round Robin",
+          "away": "12BB Seed 3",
+          "home": "12BB Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "12U",
+          "levelLabel": "BB"
+        },
+        {
+          "gameId": "65731",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "12:15PM",
+          "rink": "San Jose Grey",
+          "type": "Round Robin",
+          "away": "12BB Seed 4",
+          "home": "12BB Seed 2",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "12U",
+          "levelLabel": "BB"
+        },
+        {
+          "gameId": "65752",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "5:45PM",
+          "rink": "San Jose Orange",
+          "type": "Round Robin",
+          "away": "12BB Seed 2",
+          "home": "12BB Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "12U",
+          "levelLabel": "BB"
+        },
+        {
+          "gameId": "65753",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "6:45PM",
+          "rink": "San Jose White",
+          "type": "Round Robin",
+          "away": "12BB Seed 4",
+          "home": "12BB Seed 3",
           "awayGoals": null,
           "homeGoals": null,
           "played": false,
@@ -11959,13 +12666,13 @@
         }
       ],
       "teamLinks": {
-        "San Mateo Black Stars 12BB": "https://stats.caha.timetoscore.com/display-schedule?team=79&season=33&league=3&stat_class=1",
-        "Oakland Bears 12BB": "https://stats.caha.timetoscore.com/display-schedule?team=693&season=33&league=3&stat_class=1",
         "Lake Tahoe Grizzlies 12BB": "https://stats.caha.timetoscore.com/display-schedule?team=668&season=33&league=3&stat_class=1",
-        "Santa Clara Blackhawks 12BB": "https://stats.caha.timetoscore.com/display-schedule?team=76&season=33&league=3&stat_class=1",
-        "San Francisco Sabercats 12BB": "https://stats.caha.timetoscore.com/display-schedule?team=63&season=33&league=3&stat_class=1",
+        "Oakland Bears 12BB": "https://stats.caha.timetoscore.com/display-schedule?team=693&season=33&league=3&stat_class=1",
+        "San Mateo Black Stars 12BB": "https://stats.caha.timetoscore.com/display-schedule?team=79&season=33&league=3&stat_class=1",
         "Delta Knights 12AA": "https://stats.caha.timetoscore.com/display-schedule?team=4344&season=33&league=3&stat_class=1",
-        "Stockton Colts 12BB": "https://stats.caha.timetoscore.com/display-schedule?team=365&season=33&league=3&stat_class=1"
+        "San Francisco Sabercats 12BB": "https://stats.caha.timetoscore.com/display-schedule?team=63&season=33&league=3&stat_class=1",
+        "Stockton Colts 12BB": "https://stats.caha.timetoscore.com/display-schedule?team=365&season=33&league=3&stat_class=1",
+        "Santa Clara Blackhawks 12BB": "https://stats.caha.timetoscore.com/display-schedule?team=76&season=33&league=3&stat_class=1"
       }
     },
     {
@@ -12300,6 +13007,10 @@
             }
           ],
           "unratedTeams": [
+            "10BB Seed 1",
+            "10BB Seed 2",
+            "10BB Seed 3",
+            "10BB Seed 4",
             "Anaheim Jr. Ducks",
             "Capital Thunder",
             "Lake Tahoe Grizzlies",
@@ -13014,6 +13725,10 @@
             }
           ],
           "unratedTeams": [
+            "10BB Seed 1",
+            "10BB Seed 2",
+            "10BB Seed 3",
+            "10BB Seed 4",
             "Anaheim Jr. Ducks",
             "Capital Thunder",
             "Lake Tahoe Grizzlies",
@@ -13721,6 +14436,96 @@
           "type": "Regular",
           "away": "Vacaville Jets 10BB",
           "home": "Oakland Bears 10BB",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "10U",
+          "levelLabel": "BB"
+        },
+        {
+          "gameId": "65699",
+          "date": "03/12/27",
+          "day": "Fri",
+          "time": "1:45PM",
+          "rink": "San Jose Black",
+          "type": "Round Robin",
+          "away": "10BB Seed 4",
+          "home": "10BB Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "10U",
+          "levelLabel": "BB"
+        },
+        {
+          "gameId": "65704",
+          "date": "03/12/27",
+          "day": "Fri",
+          "time": "3:30PM",
+          "rink": "San Jose Black",
+          "type": "Round Robin",
+          "away": "10BB Seed 3",
+          "home": "10BB Seed 2",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "10U",
+          "levelLabel": "BB"
+        },
+        {
+          "gameId": "65723",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "7:00AM",
+          "rink": "San Jose Black",
+          "type": "Round Robin",
+          "away": "10BB Seed 3",
+          "home": "10BB Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "10U",
+          "levelLabel": "BB"
+        },
+        {
+          "gameId": "65725",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "8:00AM",
+          "rink": "San Jose Sharks",
+          "type": "Round Robin",
+          "away": "10BB Seed 4",
+          "home": "10BB Seed 2",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "10U",
+          "levelLabel": "BB"
+        },
+        {
+          "gameId": "65741",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "3:15PM",
+          "rink": "San Jose White",
+          "type": "Round Robin",
+          "away": "10BB Seed 2",
+          "home": "10BB Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "10U",
+          "levelLabel": "BB"
+        },
+        {
+          "gameId": "65743",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "3:45PM",
+          "rink": "San Jose Grey",
+          "type": "Round Robin",
+          "away": "10BB Seed 4",
+          "home": "10BB Seed 3",
           "awayGoals": null,
           "homeGoals": null,
           "played": false,
@@ -14914,15 +15719,15 @@
         }
       ],
       "teamLinks": {
-        "Vacaville Jets 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=694&season=33&league=3&stat_class=1",
-        "San Francisco Sabercats 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=64&season=33&league=3&stat_class=1",
-        "Stockton Colts 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=593&season=33&league=3&stat_class=1",
-        "Oakland Bears 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=541&season=33&league=3&stat_class=1",
         "Santa Clara Blackhawks 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=77&season=33&league=3&stat_class=1",
         "Santa Rosa Flyers 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=682&season=33&league=3&stat_class=1",
+        "Oakland Bears 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=541&season=33&league=3&stat_class=1",
+        "Lake Tahoe Grizzlies 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=93&season=33&league=3&stat_class=1",
         "Reno Ice 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=3657&season=33&league=3&stat_class=1",
+        "San Francisco Sabercats 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=64&season=33&league=3&stat_class=1",
         "Capital Thunder 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=136&season=33&league=3&stat_class=1",
-        "Lake Tahoe Grizzlies 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=93&season=33&league=3&stat_class=1"
+        "Stockton Colts 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=593&season=33&league=3&stat_class=1",
+        "Vacaville Jets 10BB": "https://stats.caha.timetoscore.com/display-schedule?team=694&season=33&league=3&stat_class=1"
       }
     },
     {
@@ -15105,6 +15910,10 @@
             }
           ],
           "unratedTeams": [
+            "14BB Seed 1",
+            "14BB Seed 2",
+            "14BB Seed 3",
+            "14BB Seed 4",
             "San Jose Jr. Sharks Girls 14AA"
           ]
         },
@@ -15608,7 +16417,12 @@
               "experimentalTier": "low"
             }
           ],
-          "unratedTeams": []
+          "unratedTeams": [
+            "14BB Seed 1",
+            "14BB Seed 2",
+            "14BB Seed 3",
+            "14BB Seed 4"
+          ]
         }
       },
       "games": [
@@ -16101,6 +16915,96 @@
           "type": "Regular",
           "away": "San Mateo Black Stars 14BB",
           "home": "Cupertino Cougars 14BB",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "14U",
+          "levelLabel": "BB"
+        },
+        {
+          "gameId": "65709",
+          "date": "03/12/27",
+          "day": "Fri",
+          "time": "5:15PM",
+          "rink": "San Jose Black",
+          "type": "Round Robin",
+          "away": "14BB Seed 4",
+          "home": "14BB Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "14U",
+          "levelLabel": "BB"
+        },
+        {
+          "gameId": "65714",
+          "date": "03/12/27",
+          "day": "Fri",
+          "time": "7:00PM",
+          "rink": "San Jose Black",
+          "type": "Round Robin",
+          "away": "14BB Seed 3",
+          "home": "14BB Seed 2",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "14U",
+          "levelLabel": "BB"
+        },
+        {
+          "gameId": "65735",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "1:30PM",
+          "rink": "San Jose White",
+          "type": "Round Robin",
+          "away": "14BB Seed 3",
+          "home": "14BB Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "14U",
+          "levelLabel": "BB"
+        },
+        {
+          "gameId": "65736",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "1:30PM",
+          "rink": "San Jose Black",
+          "type": "Round Robin",
+          "away": "14BB Seed 4",
+          "home": "14BB Seed 2",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "14U",
+          "levelLabel": "BB"
+        },
+        {
+          "gameId": "65756",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "7:15PM",
+          "rink": "San Jose Sharks",
+          "type": "Round Robin",
+          "away": "14BB Seed 2",
+          "home": "14BB Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "14U",
+          "levelLabel": "BB"
+        },
+        {
+          "gameId": "65757",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "7:30PM",
+          "rink": "San Jose Orange",
+          "type": "Round Robin",
+          "away": "14BB Seed 4",
+          "home": "14BB Seed 3",
           "awayGoals": null,
           "homeGoals": null,
           "played": false,
@@ -16904,11 +17808,11 @@
         }
       ],
       "teamLinks": {
+        "Santa Rosa Flyers 14BB": "https://stats.caha.timetoscore.com/display-schedule?team=3696&season=33&league=3&stat_class=1",
+        "Oakland Bears 14BB": "https://stats.caha.timetoscore.com/display-schedule?team=671&season=33&league=3&stat_class=1",
         "Lake Tahoe Grizzlies 14BB": "https://stats.caha.timetoscore.com/display-schedule?team=374&season=33&league=3&stat_class=1",
         "Cupertino Cougars 14BB": "https://stats.caha.timetoscore.com/display-schedule?team=124&season=33&league=3&stat_class=1",
-        "Santa Rosa Flyers 14BB": "https://stats.caha.timetoscore.com/display-schedule?team=3696&season=33&league=3&stat_class=1",
         "San Mateo Black Stars 14BB": "https://stats.caha.timetoscore.com/display-schedule?team=436&season=33&league=3&stat_class=1",
-        "Oakland Bears 14BB": "https://stats.caha.timetoscore.com/display-schedule?team=671&season=33&league=3&stat_class=1",
         "Santa Clara Blackhawks 14BB": "https://stats.caha.timetoscore.com/display-schedule?team=72&season=33&league=3&stat_class=1"
       }
     },
@@ -17072,7 +17976,12 @@
               "experimentalTier": "low"
             }
           ],
-          "unratedTeams": []
+          "unratedTeams": [
+            "10B Seed 1",
+            "10B Seed 2",
+            "10B Seed 3",
+            "10B Seed 4"
+          ]
         },
         "Exhibition": {
           "teams": [
@@ -17387,6 +18296,15 @@
             }
           ],
           "unratedTeams": []
+        },
+        "Round Robin": {
+          "teams": [],
+          "unratedTeams": [
+            "10B Seed 1",
+            "10B Seed 2",
+            "10B Seed 3",
+            "10B Seed 4"
+          ]
         }
       },
       "games": [
@@ -17774,6 +18692,96 @@
           "type": "Regular",
           "away": "San Francisco Sabercats 10B",
           "home": "Cupertino Cougars 10B",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "10U",
+          "levelLabel": "B East"
+        },
+        {
+          "gameId": "65703",
+          "date": "03/12/27",
+          "day": "Fri",
+          "time": "3:30PM",
+          "rink": "San Jose Sharks",
+          "type": "Round Robin",
+          "away": "10B Seed 4",
+          "home": "10B Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "10U",
+          "levelLabel": "B East"
+        },
+        {
+          "gameId": "65706",
+          "date": "03/12/27",
+          "day": "Fri",
+          "time": "3:45PM",
+          "rink": "San Jose Orange",
+          "type": "Round Robin",
+          "away": "10B Seed 3",
+          "home": "10B Seed 2",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "10U",
+          "levelLabel": "B East"
+        },
+        {
+          "gameId": "65722",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "7:00AM",
+          "rink": "San Jose Grey",
+          "type": "Round Robin",
+          "away": "10B Seed 3",
+          "home": "10B Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "10U",
+          "levelLabel": "B East"
+        },
+        {
+          "gameId": "65724",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "7:15AM",
+          "rink": "San Jose Orange",
+          "type": "Round Robin",
+          "away": "10B Seed 4",
+          "home": "10B Seed 2",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "10U",
+          "levelLabel": "B East"
+        },
+        {
+          "gameId": "65737",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "2:00PM",
+          "rink": "San Jose Grey",
+          "type": "Round Robin",
+          "away": "10B Seed 2",
+          "home": "10B Seed 1",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "10U",
+          "levelLabel": "B East"
+        },
+        {
+          "gameId": "65742",
+          "date": "03/13/27",
+          "day": "Sat",
+          "time": "3:15PM",
+          "rink": "San Jose Black",
+          "type": "Round Robin",
+          "away": "10B Seed 4",
+          "home": "10B Seed 3",
           "awayGoals": null,
           "homeGoals": null,
           "played": false,
@@ -18367,11 +19375,11 @@
         }
       ],
       "teamLinks": {
-        "Santa Clara Blackhawks 10B": "https://stats.caha.timetoscore.com/display-schedule?team=78&season=33&league=3&stat_class=1",
-        "San Mateo Black Stars 10B-1": "https://stats.caha.timetoscore.com/display-schedule?team=2906&season=33&league=3&stat_class=1",
+        "Capital Thunder 10B": "https://stats.caha.timetoscore.com/display-schedule?team=3094&season=33&league=3&stat_class=1",
         "San Francisco Sabercats 10B": "https://stats.caha.timetoscore.com/display-schedule?team=2897&season=33&league=3&stat_class=1",
+        "Santa Clara Blackhawks 10B": "https://stats.caha.timetoscore.com/display-schedule?team=78&season=33&league=3&stat_class=1",
         "Cupertino Cougars 10B": "https://stats.caha.timetoscore.com/display-schedule?team=130&season=33&league=3&stat_class=1",
-        "Capital Thunder 10B": "https://stats.caha.timetoscore.com/display-schedule?team=3094&season=33&league=3&stat_class=1"
+        "San Mateo Black Stars 10B-1": "https://stats.caha.timetoscore.com/display-schedule?team=2906&season=33&league=3&stat_class=1"
       }
     },
     {
@@ -18534,7 +19542,10 @@
               "experimentalTier": "low"
             }
           ],
-          "unratedTeams": []
+          "unratedTeams": [
+            "10B West Seed 1 10B",
+            "10B West Seed 2 10B"
+          ]
         },
         "Exhibition": {
           "teams": [
@@ -18849,6 +19860,13 @@
             }
           ],
           "unratedTeams": []
+        },
+        "Round Robin": {
+          "teams": [],
+          "unratedTeams": [
+            "10B West Seed 1 10B",
+            "10B West Seed 2 10B"
+          ]
         }
       },
       "games": [
@@ -19296,6 +20314,21 @@
           "type": "Regular",
           "away": "Santa Rosa Flyers 10B",
           "home": "San Jose Jr. Sharks Girls 10B",
+          "awayGoals": null,
+          "homeGoals": null,
+          "played": false,
+          "ageLabel": "10U",
+          "levelLabel": "B West"
+        },
+        {
+          "gameId": "65773",
+          "date": "03/14/27",
+          "day": "Sun",
+          "time": "11:15AM",
+          "rink": "San Jose Black",
+          "type": "Round Robin",
+          "away": "10B West Seed 2 10B",
+          "home": "10B West Seed 1 10B",
           "awayGoals": null,
           "homeGoals": null,
           "played": false,
@@ -19934,12 +20967,12 @@
         }
       ],
       "teamLinks": {
-        "Lake Tahoe Grizzlies 10B": "https://stats.caha.timetoscore.com/display-schedule?team=4411&season=33&league=3&stat_class=1",
-        "Vacaville Jets 10B": "https://stats.caha.timetoscore.com/display-schedule?team=28&season=33&league=3&stat_class=1",
-        "Oakland Bears 10B": "https://stats.caha.timetoscore.com/display-schedule?team=86&season=33&league=3&stat_class=1",
-        "San Mateo Black Stars 10B-2": "https://stats.caha.timetoscore.com/display-schedule?team=2907&season=33&league=3&stat_class=1",
         "Santa Rosa Flyers 10B": "https://stats.caha.timetoscore.com/display-schedule?team=39&season=33&league=3&stat_class=1",
-        "Stockton Colts Girls 10B": "https://stats.caha.timetoscore.com/display-schedule?team=4269&season=33&league=3&stat_class=1"
+        "San Mateo Black Stars 10B-2": "https://stats.caha.timetoscore.com/display-schedule?team=2907&season=33&league=3&stat_class=1",
+        "Lake Tahoe Grizzlies 10B": "https://stats.caha.timetoscore.com/display-schedule?team=4411&season=33&league=3&stat_class=1",
+        "Oakland Bears 10B": "https://stats.caha.timetoscore.com/display-schedule?team=86&season=33&league=3&stat_class=1",
+        "Stockton Colts Girls 10B": "https://stats.caha.timetoscore.com/display-schedule?team=4269&season=33&league=3&stat_class=1",
+        "Vacaville Jets 10B": "https://stats.caha.timetoscore.com/display-schedule?team=28&season=33&league=3&stat_class=1"
       }
     }
   ],
